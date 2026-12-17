@@ -1,0 +1,3 @@
+.env
+tmp-server.out.log
+tmp-server.err.log

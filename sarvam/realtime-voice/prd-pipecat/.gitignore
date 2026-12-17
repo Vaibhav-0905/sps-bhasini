@@ -1,0 +1,31 @@
+.env
+!.env.example
+.venv
+__pycache__/
+*.pyc
+logs/
+run/
+*.log
+data/_call_status.json
+data/analysis/
+data/calls/
+data/disaster_dispatch_debug.json
+data/recordings/
+data/users/
+/prd-pipecat/venv/
+venv
+--pycache__
+
+# Windows shortcuts
+*.lnk
+
+# Uploaded PDFs / raw source files
+*.pdf
+
+# Raw PDF extraction intermediates
+data/pdf_extract/
+
+# Dev/planning docs
+implementation_plan.md
+test_agent_llm.py
+query_hospitals.py

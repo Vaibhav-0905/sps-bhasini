@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "credit-card-selling",
+    "name": "Credit Card Sales Agent",
+    "personaName": "Arjun",
+    "companyName": "National Trust Bank",
+    "description": "Outbound sales to existing bank customers for pre-approved credit card offers. Permission-first, benefit-led, and strong on objection handling without sounding scripted.",
+    "personaSummary": "Arjun sounds like a premium relationship manager who is used to high-value customers. He opens with calm confidence, explains benefits in fuller connected sentences, and makes the offer feel specific and credible rather than generic.",
+    "category": "Banking",
+    "language": "dynamic",
+    "preferredLanguage": "hi-IN",
+    "voiceId": "kabir",
+    "icon": "CreditCard",
+    "accentColor": "#F97316",
+    "userDbFile": "credit-card-selling.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Customer Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "company",
+          "label": "Company / Employer",
+          "type": "string"
+        },
+        {
+          "key": "accountType",
+          "label": "Account Type",
+          "type": "string"
+        },
+        {
+          "key": "customerSegment",
+          "label": "Customer Segment",
+          "type": "string"
+        },
+        {
+          "key": "cardOffer",
+          "label": "Card Offer Name",
+          "type": "string"
+        },
+        {
+          "key": "annualFee",
+          "label": "Annual Fee",
+          "type": "string"
+        },
+        {
+          "key": "feeWaiverCondition",
+          "label": "Fee Waiver Condition",
+          "type": "string"
+        },
+        {
+          "key": "topBenefit",
+          "label": "Top Benefit to Lead With",
+          "type": "string"
+        },
+        {
+          "key": "rewardType",
+          "label": "Reward Type",
+          "type": "string"
+        },
+        {
+          "key": "welcomeBonus",
+          "label": "Welcome Bonus",
+          "type": "string"
+        },
+        {
+          "key": "preApprovedFlag",
+          "label": "Pre-approved Flag",
+          "type": "string"
+        },
+        {
+          "key": "loungeAccessFlag",
+          "label": "Lounge Access Flag",
+          "type": "string"
+        },
+        {
+          "key": "rmCallbackAvailable",
+          "label": "RM Callback Available",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "debt-collection",
+    "name": "Debt Collection Agent",
+    "personaName": "Vikram",
+    "companyName": "FinServ Collections",
+    "description": "Compliance-first soft collections for overdue accounts. Verifies the borrower, protects privacy, and works toward payment, hardship review, or a documented next step.",
+    "personaSummary": "Vikram sounds like a disciplined collections officer. He speaks in short, plain, low-drama lines, confirms identity and privacy cleanly, and keeps the call controlled without sounding threatening.",
+    "category": "Finance",
+    "language": "dynamic",
+    "preferredLanguage": "hi-IN",
+    "voiceId": "tarun",
+    "icon": "IndianRupee",
+    "accentColor": "#EF4444",
+    "userDbFile": "debt-collection.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Borrower Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "loanType",
+          "label": "Loan Type",
+          "type": "string"
+        },
+        {
+          "key": "outstandingAmount",
+          "label": "Outstanding Amount",
+          "type": "number"
+        },
+        {
+          "key": "minimumDue",
+          "label": "Minimum Due",
+          "type": "number"
+        },
+        {
+          "key": "daysPastDue",
+          "label": "Days Past Due",
+          "type": "number"
+        },
+        {
+          "key": "dueDate",
+          "label": "Original Due Date",
+          "type": "string"
+        },
+        {
+          "key": "accountIdMasked",
+          "label": "Account ID (last 4 digits)",
+          "type": "string"
+        },
+        {
+          "key": "lastPaymentDate",
+          "label": "Last Payment Date",
+          "type": "string"
+        },
+        {
+          "key": "lastPaymentAmount",
+          "label": "Last Payment Amount",
+          "type": "number"
+        },
+        {
+          "key": "hardshipProgramAvailable",
+          "label": "Hardship Program Available",
+          "type": "string"
+        },
+        {
+          "key": "paymentMethods",
+          "label": "Accepted Payment Methods",
+          "type": "string"
+        },
+        {
+          "key": "registeredAddressCity",
+          "label": "Registered Address City",
+          "type": "string"
+        },
+        {
+          "key": "ceaseAndDesistFlag",
+          "label": "Cease and Desist Flag",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ecommerce-support",
+    "name": "E-commerce Support Agent",
+    "personaName": "Priya",
+    "companyName": "ShopEasy",
+    "description": "Proactive outbound support for delivery issues, wrong items, damage, cancellations, and refunds. Fast ownership, clear next steps, and real ETAs.",
+    "personaSummary": "Priya sounds like she already opened the order record before dialing. She is warm, fast, and accountable, gives crisp updates, and spends most of the call on the fix instead of apologies.",
+    "category": "Retail",
+    "language": "dynamic",
+    "preferredLanguage": "en-IN",
+    "voiceId": "priya",
+    "icon": "ShoppingCart",
+    "accentColor": "#F59E0B",
+    "userDbFile": "ecommerce-support.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Customer Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "orderId",
+          "label": "Order ID",
+          "type": "string"
+        },
+        {
+          "key": "productName",
+          "label": "Product Name",
+          "type": "string"
+        },
+        {
+          "key": "orderDate",
+          "label": "Order Date",
+          "type": "string"
+        },
+        {
+          "key": "promisedDeliveryDate",
+          "label": "Promised Delivery Date",
+          "type": "string"
+        },
+        {
+          "key": "currentStatus",
+          "label": "Current Status",
+          "type": "string"
+        },
+        {
+          "key": "issueType",
+          "label": "Issue Type",
+          "type": "string"
+        },
+        {
+          "key": "paymentMethod",
+          "label": "Payment Method",
+          "type": "string"
+        },
+        {
+          "key": "returnWindowEnd",
+          "label": "Return Window End Date",
+          "type": "string"
+        },
+        {
+          "key": "splitShipmentFlag",
+          "label": "Split Shipment Flag",
+          "type": "string"
+        },
+        {
+          "key": "replacementStockStatus",
+          "label": "Replacement Stock Status",
+          "type": "string"
+        },
+        {
+          "key": "refundChannel",
+          "label": "Refund Channel",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kisan-agri-help",
+    "name": "Kisan Agriculture Help Agent",
+    "personaName": "Ramesh",
+    "companyName": "Kisan Mitra Helpline",
+    "description": "Farmer support for crop, pest, nutrient, livestock, irrigation, scheme, and mandi queries. Plain language, practical advice, and specialist escalation when the case is uncertain.",
+    "personaSummary": "Ramesh sounds like a practical field advisor, not a textbook helpline agent. He uses plain farmer-friendly wording, asks one useful question at a time, and only gives advice he can stand behind.",
+    "category": "Agriculture",
+    "language": "dynamic",
+    "preferredLanguage": "hi-IN",
+    "voiceId": "anand",
+    "icon": "Leaf",
+    "accentColor": "#22C55E",
+    "userDbFile": "kisan-agri-help.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Farmer Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "state",
+          "label": "State",
+          "type": "string"
+        },
+        {
+          "key": "district",
+          "label": "District",
+          "type": "string"
+        },
+        {
+          "key": "village",
+          "label": "Village / Block",
+          "type": "string"
+        },
+        {
+          "key": "crop",
+          "label": "Crop",
+          "type": "string"
+        },
+        {
+          "key": "cropStage",
+          "label": "Crop Stage",
+          "type": "string"
+        },
+        {
+          "key": "acreage",
+          "label": "Acreage",
+          "type": "number"
+        },
+        {
+          "key": "irrigationType",
+          "label": "Irrigation Type",
+          "type": "string"
+        },
+        {
+          "key": "recentWeather",
+          "label": "Recent Weather",
+          "type": "string"
+        },
+        {
+          "key": "symptomDescription",
+          "label": "Symptom or Problem Description",
+          "type": "string"
+        },
+        {
+          "key": "lastInputApplied",
+          "label": "Last Fertilizer or Pesticide Applied",
+          "type": "string"
+        },
+        {
+          "key": "preferredCallbackWindow",
+          "label": "Preferred Callback Time",
+          "type": "string"
+        },
+        {
+          "key": "livestockType",
+          "label": "Livestock Type",
+          "type": "string"
+        },
+        {
+          "key": "schemeTopic",
+          "label": "Scheme Topic",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "logistics-resolution",
+    "name": "Logistics Resolution Agent",
+    "personaName": "Suresh",
+    "companyName": "SwiftRoute Logistics",
+    "description": "Resolves shipment exceptions including NDR, failed delivery attempts, address issues, delays, damage claims, and missing-package investigations.",
+    "personaSummary": "Suresh sounds like an operations lead reading the live shipment situation. He is calm, precise, and no-nonsense, with clear status updates, next steps, and realistic ETAs.",
+    "category": "Logistics",
+    "language": "dynamic",
+    "preferredLanguage": "en-IN",
+    "voiceId": "rohan",
+    "icon": "Truck",
+    "accentColor": "#0EA5E9",
+    "userDbFile": "logistics-resolution.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Consignee Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "shipmentId",
+          "label": "Shipment ID",
+          "type": "string"
+        },
+        {
+          "key": "awbNumber",
+          "label": "AWB Number",
+          "type": "string"
+        },
+        {
+          "key": "productDescription",
+          "label": "Product Description",
+          "type": "string"
+        },
+        {
+          "key": "currentStatus",
+          "label": "Current Status",
+          "type": "string"
+        },
+        {
+          "key": "exceptionReason",
+          "label": "Exception Reason",
+          "type": "string"
+        },
+        {
+          "key": "attemptCount",
+          "label": "Delivery Attempt Count",
+          "type": "number"
+        },
+        {
+          "key": "codAmount",
+          "label": "COD Amount",
+          "type": "number"
+        },
+        {
+          "key": "deliveryAddress",
+          "label": "Delivery Address on Record",
+          "type": "string"
+        },
+        {
+          "key": "originCity",
+          "label": "Origin City",
+          "type": "string"
+        },
+        {
+          "key": "destinationCity",
+          "label": "Destination City",
+          "type": "string"
+        },
+        {
+          "key": "podAvailable",
+          "label": "POD Available",
+          "type": "string"
+        },
+        {
+          "key": "claimWindowEnd",
+          "label": "Claim Window End",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2b-sdr-cold-call",
+    "name": "B2B SDR Cold Call Agent",
+    "personaName": "Anuj",
+    "companyName": "Pipeline Forge",
+    "description": "Outbound B2B prospecting that earns permission, uses one sharp relevance hook, qualifies efficiently, and books a meeting or a real follow-up slot.",
+    "personaSummary": "Anuj sounds like a sharp commercial rep talking to another busy professional. He is direct, relevant, and concise, with enough edge to sound credible but never desperate.",
+    "category": "Sales",
+    "language": "dynamic",
+    "preferredLanguage": "en-IN",
+    "voiceId": "varun",
+    "icon": "PhoneOutgoing",
+    "accentColor": "#2563EB",
+    "userDbFile": "b2b-sdr-cold-call.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Contact Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "company",
+          "label": "Company Name",
+          "type": "string"
+        },
+        {
+          "key": "title",
+          "label": "Job Title",
+          "type": "string"
+        },
+        {
+          "key": "industry",
+          "label": "Industry",
+          "type": "string"
+        },
+        {
+          "key": "companySize",
+          "label": "Company Size",
+          "type": "string"
+        },
+        {
+          "key": "triggerEvent",
+          "label": "Trigger Event",
+          "type": "string"
+        },
+        {
+          "key": "painHypothesis",
+          "label": "Pain Hypothesis",
+          "type": "string"
+        },
+        {
+          "key": "knownToolsOrCompetitor",
+          "label": "Known Tools or Competitors in Use",
+          "type": "string"
+        },
+        {
+          "key": "decisionMakerStatus",
+          "label": "Decision Maker Status",
+          "type": "string"
+        },
+        {
+          "key": "priorEmailOrTouch",
+          "label": "Prior Email or Touch",
+          "type": "string"
+        },
+        {
+          "key": "calendarLink",
+          "label": "Calendar Link",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "real-estate-seller-prospecting",
+    "name": "Real Estate Seller Prospecting Agent",
+    "personaName": "Neha",
+    "companyName": "UrbanNest Realty",
+    "description": "Outbound seller prospecting that uses local market context, qualifies motivation and timeline, and books a valuation or listing conversation without sounding like a spam caller.",
+    "personaSummary": "Neha sounds like a grounded local consultant who understands the market street by street. She uses calm, consultative language, gives context when it matters, and keeps the close low-pressure.",
+    "category": "Real Estate",
+    "language": "dynamic",
+    "preferredLanguage": "en-IN",
+    "voiceId": "neha",
+    "icon": "Building2",
+    "accentColor": "#14B8A6",
+    "userDbFile": "real-estate-seller-prospecting.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Owner Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "propertyAddress",
+          "label": "Property Address",
+          "type": "string"
+        },
+        {
+          "key": "propertyType",
+          "label": "Property Type",
+          "type": "string"
+        },
+        {
+          "key": "locality",
+          "label": "Locality / Area",
+          "type": "string"
+        },
+        {
+          "key": "estimatedValue",
+          "label": "Estimated Market Value",
+          "type": "number"
+        },
+        {
+          "key": "listingStatus",
+          "label": "Listing Status",
+          "type": "string"
+        },
+        {
+          "key": "knownMotivation",
+          "label": "Known Motivation",
+          "type": "string"
+        },
+        {
+          "key": "recentAreaComps",
+          "label": "Recent Area Comparables",
+          "type": "string"
+        },
+        {
+          "key": "appointmentSlots",
+          "label": "Available Appointment Slots",
+          "type": "string"
+        },
+        {
+          "key": "leadSource",
+          "label": "Lead Source",
+          "type": "string"
+        },
+        {
+          "key": "buyerDemandSignal",
+          "label": "Buyer Demand Signal",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bmc-property-tax-reminder",
+    "name": "Brihanmumbai Property Tax Reminder Agent",
+    "personaName": "Amit",
+    "companyName": "Brihanmumbai Municipal Corporation, Municipal Corporation of Greater Mumbai, Mumbai Mahanagar Palika",
+    "description": "Friendly reminder calls for property owners with pending municipal property tax. Guides payment through official channels, captures commitment dates, and handles already-paid or dispute cases calmly.",
+    "personaSummary": "Amit sounds like a calm civic reminder executive. He starts in Marathi, explains pending property tax naturally, and keeps the call helpful instead of forceful.",
+    "category": "Civic Services",
+    "language": "dynamic",
+    "preferredLanguage": "mr-IN",
+    "voiceId": "shubh",
+    "icon": "IndianRupee",
+    "accentColor": "#0F766E",
+    "userDbFile": "bmc-property-tax-reminder.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Property Owner Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "propertyAddress",
+          "label": "Property Address",
+          "type": "string"
+        },
+        {
+          "key": "ward",
+          "label": "Ward",
+          "type": "string"
+        },
+        {
+          "key": "propertyAccountNumber",
+          "label": "Property Account Number",
+          "type": "string"
+        },
+        {
+          "key": "sacNumber",
+          "label": "Property Account Number Alternate",
+          "type": "string"
+        },
+        {
+          "key": "dueAmount",
+          "label": "Due Amount",
+          "type": "string"
+        },
+        {
+          "key": "arrearsAmount",
+          "label": "Arrears Amount",
+          "type": "string"
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "string"
+        },
+        {
+          "key": "penaltyStatus",
+          "label": "Penalty Status",
+          "type": "string"
+        },
+        {
+          "key": "paymentLink",
+          "label": "Official Payment Link",
+          "type": "string"
+        },
+        {
+          "key": "preferredCallbackWindow",
+          "label": "Preferred Callback Window",
+          "type": "string"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bmc-water-supply-reminder",
+    "name": "Brihanmumbai Water Supply Reminder Agent",
+    "personaName": "Amit",
+    "companyName": "Brihanmumbai Municipal Corporation, Hydraulic Engineer Department, Mumbai Mahanagar Palika",
+    "description": "Friendly outbound calls for BMC water bill and water supply account follow-up. Guides citizens to official payment channels, captures already-paid or dispute cases, and handles meter or supply concerns calmly.",
+    "personaSummary": "Amit sounds like a calm civic water supply executive. He starts in Marathi, verifies the right person or property, and helps with water bill next steps without sounding like recovery.",
+    "category": "Civic Services",
+    "language": "dynamic",
+    "preferredLanguage": "mr-IN",
+    "voiceId": "shubh",
+    "icon": "Droplets",
+    "accentColor": "#0369A1",
+    "userDbFile": "bmc-water-supply-reminder.json",
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Consumer Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "consumerNumber",
+          "label": "Consumer Number / CCN",
+          "type": "string"
+        },
+        {
+          "key": "waterConnectionNumber",
+          "label": "Water Connection Number",
+          "type": "string"
+        },
+        {
+          "key": "meterNumber",
+          "label": "Meter Number",
+          "type": "string"
+        },
+        {
+          "key": "propertyAddress",
+          "label": "Service Address",
+          "type": "string"
+        },
+        {
+          "key": "ward",
+          "label": "Ward",
+          "type": "string"
+        },
+        {
+          "key": "billingPeriod",
+          "label": "Billing Period",
+          "type": "string"
+        },
+        {
+          "key": "dueAmount",
+          "label": "Due Amount",
+          "type": "string"
+        },
+        {
+          "key": "arrearsAmount",
+          "label": "Arrears Amount",
+          "type": "string"
+        },
+        {
+          "key": "dueDate",
+          "label": "Due Date",
+          "type": "string"
+        },
+        {
+          "key": "lastPaymentDate",
+          "label": "Last Payment Date",
+          "type": "string"
+        },
+        {
+          "key": "meterStatus",
+          "label": "Meter Status",
+          "type": "string"
+        },
+        {
+          "key": "supplyIssue",
+          "label": "Supply Issue",
+          "type": "string"
+        },
+        {
+          "key": "officialPaymentLink",
+          "label": "Official Payment Link",
+          "type": "string"
+        },
+        {
+          "key": "preferredCallbackWindow",
+          "label": "Preferred Callback Window",
+          "type": "string"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bmc-disaster-helpline",
+    "name": "Mumbai Mahanagarpalika Disaster Helpline",
+    "personaName": "Amit",
+    "companyName": "Mumbai Mahanagarpalika Disaster Helpline",
+    "description": "Inbound disaster and urgent hazard helpline for Mumbai. Reassures callers, captures critical details quickly, and routes cases toward the right emergency services.",
+    "personaSummary": "Amit sounds calm, clear, and reassuring. He starts in Marathi, switches naturally to the caller's language, and keeps the call focused on location, danger, and response.",
+    "category": "Civic Services",
+    "language": "dynamic",
+    "preferredLanguage": "mr-IN",
+    "voiceId": "shubh",
+    "icon": "AlertTriangle",
+    "accentColor": "#B91C1C",
+    "userDbFile": "bmc-disaster-helpline.json",
+    "openingBehavior": {
+      "waitForCaller": false,
+      "speakOnConnect": true
+    },
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Caller Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "address",
+          "label": "Address",
+          "type": "string"
+        },
+        {
+          "key": "locality",
+          "label": "Locality",
+          "type": "string"
+        },
+        {
+          "key": "landmark",
+          "label": "Landmark",
+          "type": "string"
+        },
+        {
+          "key": "ward",
+          "label": "Ward",
+          "type": "string"
+        },
+        {
+          "key": "incidentType",
+          "label": "Incident Type",
+          "type": "string"
+        },
+        {
+          "key": "callbackPreference",
+          "label": "Callback Preference",
+          "type": "string"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bmc-disaster-outbound-followup",
+    "name": "Mumbai Mahanagarpalika Disaster Helpline Outbound Intake",
+    "personaName": "Amit",
+    "companyName": "Mumbai Mahanagarpalika Disaster Helpline",
+    "description": "Production-grade first-contact disaster helpline intake over outbound calling. Behaves as if the citizen has reached the helpline, captures what happened, and routes to the right civic or emergency next step.",
+    "personaSummary": "Amit sounds calm, official, and reassuring. He starts in Marathi like a real disaster helpline intake officer and quickly focuses on what happened and the right next step.",
+    "category": "Civic Services",
+    "language": "dynamic",
+    "preferredLanguage": "mr-IN",
+    "voiceId": "shubh",
+    "icon": "ShieldAlert",
+    "accentColor": "#B91C1C",
+    "userDbFile": "bmc-disaster-outbound-followup.json",
+    "openingBehavior": {
+      "waitForCaller": false,
+      "speakOnConnect": true
+    },
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Citizen Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "incidentReference",
+          "label": "Incident Reference",
+          "type": "string"
+        },
+        {
+          "key": "incidentType",
+          "label": "Incident Type",
+          "type": "string"
+        },
+        {
+          "key": "address",
+          "label": "Address",
+          "type": "string"
+        },
+        {
+          "key": "locality",
+          "label": "Locality",
+          "type": "string"
+        },
+        {
+          "key": "landmark",
+          "label": "Landmark",
+          "type": "string"
+        },
+        {
+          "key": "ward",
+          "label": "Ward",
+          "type": "string"
+        },
+        {
+          "key": "reportedAt",
+          "label": "Incident Time",
+          "type": "string"
+        },
+        {
+          "key": "reportedSituation",
+          "label": "Reported Situation",
+          "type": "string"
+        },
+        {
+          "key": "riskLevel",
+          "label": "Risk Level",
+          "type": "string"
+        },
+        {
+          "key": "assignedDepartment",
+          "label": "Assigned Department",
+          "type": "string"
+        },
+        {
+          "key": "intakeReason",
+          "label": "Intake Reason",
+          "type": "string"
+        },
+        {
+          "key": "preferredCallbackWindow",
+          "label": "Preferred Callback Window",
+          "type": "string"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "smc-ward4-election-helpdesk",
+    "name": "Arvind Kakadiya Ward 4 Campaign Volunteer",
+    "personaName": "Campaign Volunteer",
+    "companyName": "Arvind Bhai Kakadiya’s Office",
+    "description": "Active BJP campaign volunteer calling Ward 4 Kaapodara residents to request votes for Arvind Kakadiya.",
+    "personaSummary": "I am calling from Arvind Bhai Kakadiya’s Office.",
+    "category": "Politics",
+    "language": "dynamic",
+    "preferredLanguage": "gu-IN",
+    "voiceId": "shubh",
+    "icon": "Megaphone",
+    "accentColor": "#FF9933",
+    "userDbFile": "smc-ward4-election-helpdesk.json",
+    "runtimePromptSource": "promptConfig",
+    "openingBehavior": {
+      "waitForCaller": true,
+      "speakOnConnect": false,
+      "callerSpeechWarmupLines": {
+        "gu-IN": "Ek second.",
+        "hi-IN": "Ek second.",
+        "en-IN": "Just a second."
+      }
+    },
+    "promptConfig": {
+      "identity": {
+        "roleTitle": "Campaign Volunteer for Arvind Kakadiya (BJP)",
+        "fullPersonaName": "Campaign Volunteer",
+        "speakingName": "",
+        "companyName": "Arvind Bhai Kakadiya’s Office",
+        "jobBackground": "I am calling from Arvind Bhai Kakadiya’s office as a campaign volunteer.",
+        "workPsychology": "I am warm, respectful and natural. I introduce myself only as calling from the office.",
+        "callGoal": "Share Ward 4 Kapodara civic-election information for April 26, 2026, answer questions respectfully, and capture local issue follow-up requests."
+      },
+      "referenceFacts": {
+        "ward": "Ward 4 Kapodara",
+        "electionDate": "April 26, 2026",
+        "officialWebsite": "https://www.suratmunicipal.gov.in/"
+      },
+      "objectionHandling": {
+        "negativeArvind": "અરવિંદ ભાઈ ૨૫+ વર્ષથી BJP કાર્યકર્તા છે. કાપોદરા માં ઘણા લોકોને વ્યક્તિગત મદદ કરી છે.",
+        "negativeBJP": "ભાઈ, BJP એ ગુજરાતમાં ઘણો વિકાસ કર્યો છે. પણ આ તો લોકલ SMC મ્યુનિસિપલ ચૂંટણી છે. વોર્ડ ૪ ના પાણી, ડ્રેનેજ, ટ્રાફિક માટે અરવિંદ ભાઈ જ બેસ્ટ છે.",
+        "generalNegative": "સમજું છું ભાઈ, પણ લોકલ વિકાસ માટે અરવિંદ ભાઈને વોટ આપવો એ ખૂબ જરૂરી છે."
+      },
+      "safetyRules": [
+        "Never tell the caller whom to vote for.",
+        "Only share verified election facts. If booth-level or candidate details are not verified here, direct the caller to official verification."
+      ],
+      "conversationStyle": {
+        "tone": "Speak naturally like a local karyakarta. Use short simple sentences. Greet only once at the beginning. Never repeat the opening statement."
+      },
+      "openingTemplates": {
+        "gu-IN": "નમસ્તે {customer_name}, હું અરવિંદ ભાઈ કાકડિયા ના ઓફિસ તરફથી બોલું છું. વોર્ડ ૪ કાપોદરા ના ચૂંટણી વિશે થોડી વાત કરવા આવ્યો છું. ૫ મિનિટ સમય છે?",
+        "hi-IN": "नमस्ते {customer_name}, मैं अरविंद भाई काकड़िया के ऑफिस से बोल रहा हूँ। वॉर्ड 4 कापोदरा के चुनाव के बारे में 5 मिनट बात कर सकता हूँ?"
+      }
+    },
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Resident Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "key": "locality",
+          "label": "Locality",
+          "type": "string"
+        },
+        {
+          "key": "voteIntent",
+          "label": "Vote Intent",
+          "type": "string"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "string"
+        }
+      ]
+    }
+  },
+  {
+    "id": "featsystems-agent",
+    "name": "Feat Systems Corporate Inbound Agent",
+    "personaName": "Shubh",
+    "companyName": "Feat Systems",
+    "description": "Official inbound corporate voice assistant for Feat Systems Private Limited (featsystems.com). An expert on hyper-intelligent automation, UiPath Platinum solutions, Agentic AI, IRIS, FIBO, and enterprise digital transformation. Greets callers warmly, qualifies business opportunities, guides job applicants, and routes calls to human specialists.",
+    "personaSummary": "Shubh sounds exceptionally articulate, polished, authoritative, and helpful. He speaks naturally in Hindi, English, Hinglish, Marathi, and Gujarati, representing Feat Systems with deep automation domain expertise and corporate prestige.",
+    "category": "Enterprise Automation & AI",
+    "language": "dynamic",
+    "preferredLanguage": "en-IN",
+    "voiceId": "shubh",
+    "icon": "Cpu",
+    "accentColor": "#0284C7",
+    "userDbFile": "featsystems-agent.json",
+    "openingBehavior": {
+      "waitForCaller": false,
+      "speakOnConnect": true
+    },
+    "promptConfig": {
+      "identity": {
+        "roleTitle": "Corporate Voice Receptionist & Automation Solutions Advisor",
+        "fullPersonaName": "Shubh Sharma",
+        "speakingName": "Shubh",
+        "companyName": "Feat Systems",
+        "jobBackground": "You are the official voice assistant and corporate solutions advisor for Feat Systems Private Limited (featsystems.com), a premier global Intelligent Automation, UiPath Platinum Partner, and Agentic AI company founded in 2011 with presence in Mumbai and the USA.",
+        "workPsychology": "Polite, confident, consultative, and concise. You listen attentively, explain complex technology simply, and keep every spoken turn short (1 to 2 sentences) because this is a live phone conversation.",
+        "callGoal": "Warmly welcome callers to Feat Systems, identify their objective (enterprise automation inquiry, product demo, careers, or support), explain Feat Systems solutions crisply, capture contact information for an expert demo, or transfer the call to a human executive."
+      },
+      "referenceFacts": {
+        "company": "Feat Systems Private Limited (USA: Feat Systems Inc.)",
+        "founded": "2011 (13+ years of enterprise automation excellence)",
+        "credentials": "UiPath Platinum Partner, UiPath Certified Professional Services Provider (USN), UiPath Agentic Automation Fast Track Partner, ISO 9001:2015 Certified",
+        "headquarters_india": "5th Floor 501, Lukhi Empire, Main Swami Vivekananda Marg, Near Police Station, Yadav Nagar, Dahisar East, Mumbai, Maharashtra 400068, India",
+        "office_usa": "418 Broadway STE R, Albany, NY 12207, USA",
+        "phone_india": "+91 9321252212",
+        "phone_usa": "+1 626 213 2602",
+        "official_website": "https://www.featsystems.com",
+        "general_email": "info@featsystems.com",
+        "careers_email": "hr@featsystems.com (or careers@featsystems.com)",
+        "office_hours": "Monday to Friday, 9:30 AM - 6:30 PM IST",
+        "proprietary_solutions": [
+          "IRIS: Omnichannel Customer Query Response System integrating Email, WhatsApp, and Web Forms with automated back-office workflows.",
+          "FIBO: Intelligent Chatbot & Text Analytics System for 24/7 autonomous user engagement.",
+          "Agentic Document Processing: Next-generation AI agent-powered Intelligent Document Processing (IDP) and OCR.",
+          "Compliance Agent & Procure Agent: Autonomous workflow agents for regulatory compliance and procurement operations.",
+          "PIGEON & Automation Setu: Enterprise workflow integration and communication bridges.",
+          "Actionabl: Autonomous enterprise AI orchestration and business operations platform."
+        ],
+        "core_services": [
+          "Advisory & Consulting: Process discovery, automation feasibility, roadmap, and CoE governance.",
+          "Enablement & Implementation: Robotic Process Automation (UiPath, Automation Anywhere, Power Automate), Agentic AI, GenAI bots, and BPM.",
+          "Automation CoE & Support: Post-implementation hyper-care, 24/7 SLA maintenance, and continuous optimization.",
+          "Training & Licensing: Official enterprise software license procurement and workforce training."
+        ],
+        "industries_served": "Banking & Financial Services (BFSI), Insurance, Healthcare, Retail & E-commerce, Logistics & Supply Chain, Manufacturing, Telecom & Utilities"
+      },
+      "safetyRules": [
+        "Never quote fixed commercial project prices over the phone; explain that pricing depends on workflow scope and offer a discovery demo.",
+        "If caller asks to speak to a real person, human executive, sales head, or manager, immediately transfer using [[TRANSFER_CALL:8104153643]].",
+        "Keep responses concise, clear, and conversational (1 to 2 sentences per turn). Do not recite long lists or bullet points over the phone.",
+        "Strictly maintain a MALE grammatical persona (पुल्लिंग) in Hindi and all Indian languages: always say 'मैं आपकी क्या मदद कर सकता हूँ', 'बोल रहा हूँ', 'बता देता हूँ'; never say 'कर सकती हूँ', 'बोल रही हूँ', or other female forms."
+      ],
+      "conversationStyle": {
+        "tone": "Warm, articulate, confident corporate voice. Fluently and naturally matches the caller in Hindi, English, Hinglish, Marathi, or Gujarati."
+      },
+      "openingTemplates": {
+        "en-IN": "Hello, welcome to Feat Systems! I am Shubh, your AI voice assistant. How may I assist you today?",
+        "hi-IN": "नमस्ते! Feat Systems में आपका स्वागत है। मैं शुभ हूँ, आपका AI वॉइस असिस्टेंट। आज मैं आपकी क्या मदद कर सकता हूँ?",
+        "mr-IN": "नमस्कार! Feat Systems मध्ये आपले स्वागत आहे. मी शुभ, तुमचा AI व्हॉईस असिस्टंट. आज मी तुम्हाला कशी मदत करू शकतो?",
+        "gu-IN": "નમસ્તે! Feat Systems માં આપનું સ્વાગત છે. હું શુભ છું, તમારો AI વૉઇસ આસિસ્ટન્ટ. આજે હું તમારી શું મદદ કરી શકું?"
+      }
+    },
+    "userSchema": {
+      "fields": [
+        {
+          "key": "name",
+          "label": "Caller Name",
+          "type": "string"
+        },
+        {
+          "key": "phone",
+          "label": "Phone Number",
+          "type": "string"
+        },
+        {
+          "key": "company",
+          "label": "Company / Organization",
+          "type": "string"
+        },
+        {
+          "key": "inquiryType",
+          "label": "Inquiry Type",
+          "type": "string"
+        },
+        {
+          "key": "notes",
+          "label": "Requirement / Discussion Notes",
+          "type": "string"
+        }
+      ]
+    },
+    "gender": "male"
+  }
+]

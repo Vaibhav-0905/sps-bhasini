@@ -1,0 +1,1427 @@
+{
+  "metadata": {
+    "source": "BMC Connect Diary 2025 (Condensed)",
+    "total_wards": 24
+  },
+  "general_emergency_numbers": {
+    "disaster_control": [
+      "1916",
+      "22620251",
+      "22694725",
+      "22694727",
+      "9833806409"
+    ],
+    "fire_brigade": [
+      "101",
+      "23083239",
+      "23001392",
+      "9820702531"
+    ],
+    "police_control": [
+      "100",
+      "22633319",
+      "22623054",
+      "22621855"
+    ],
+    "traffic_control": [
+      "24937755",
+      "24937747",
+      "24940303"
+    ],
+    "ambulance_helpline": [
+      "108",
+      "102"
+    ],
+    "gas_leak_emergency": [
+      "1916",
+      "22620251",
+      "1800224344"
+    ]
+  },
+  "wards": {
+    "A": {
+      "name": "A Ward",
+      "phone": "22607000",
+      "control_room": {
+        "numbers": [
+          "22607062"
+        ],
+        "mobile": "9820574323"
+      },
+      "ac": {
+        "name": "Jaydeep More",
+        "mobile": "9969666505",
+        "office": "22607000, Ext 7006"
+      },
+      "dmc": {
+        "name": "Dr Sangita Hasnale",
+        "mobile": "9167203779"
+      },
+      "fire_stations": [
+        {
+          "name": "Nariman Point",
+          "mobile": "9967548572",
+          "phone": "22882787"
+        },
+        {
+          "name": "Colaba",
+          "mobile": "9653314912",
+          "phone": "22043603"
+        },
+        {
+          "name": "Fort",
+          "mobile": "9892220658",
+          "phone": "22611942"
+        },
+        {
+          "name": "Carnac Bunder (Indira Dock)",
+          "mobile": "9920031101",
+          "phone": "22611589"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "MRA Road",
+          "mobile": "8976947179",
+          "phone": "22620759 22621313"
+        },
+        {
+          "name": "Azad Maidan",
+          "mobile": "8976947178",
+          "phone": "22620697 22678115"
+        },
+        {
+          "name": "Marine Drive",
+          "mobile": "8976947165",
+          "phone": "22880265"
+        },
+        {
+          "name": "Colaba",
+          "mobile": "8976947163",
+          "phone": "2204370222856 817"
+        },
+        {
+          "name": "Cuffe Parade",
+          "mobile": "8976947164",
+          "phone": "22188009 22180588"
+        },
+        {
+          "name": "Colaba",
+          "mobile": "8850290699",
+          "phone": "8976952512"
+        },
+        {
+          "name": "Azad Maidan",
+          "mobile": "8975752547",
+          "phone": "---"
+        }
+      ]
+    },
+    "B": {
+      "name": "B Ward",
+      "phone": "– 2373 6622, 23746796",
+      "control_room": {
+        "numbers": [
+          "23794000"
+        ],
+        "mobile": "9324938676"
+      },
+      "ac": {
+        "name": "Nitin Shukla",
+        "mobile": "9930449855",
+        "office": "23736622, 23780133"
+      },
+      "dmc": {
+        "name": "Dr Sangita Hasnale",
+        "mobile": "9167203779"
+      },
+      "fire_stations": [],
+      "police_stations": []
+    },
+    "C": {
+      "name": "C Ward",
+      "phone": "– 22014022",
+      "control_room": {
+        "numbers": [],
+        "mobile": "7039700715"
+      },
+      "ac": {
+        "name": "SanjayIngle",
+        "mobile": "9819295131",
+        "office": "22014022, 22055450"
+      },
+      "dmc": {
+        "name": "Dr Sangita Hasnale",
+        "mobile": "9167203779"
+      },
+      "fire_stations": [
+        {
+          "name": "JSS Road (Mini Fire Station)",
+          "mobile": "9221096692",
+          "phone": "--"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "L T Marg",
+          "mobile": "8976947208",
+          "phone": "22080303 22069230"
+        },
+        {
+          "name": "Marin Drive",
+          "mobile": "8976947165",
+          "phone": "22880265"
+        },
+        {
+          "name": "Kalbadevi",
+          "mobile": "9967911047",
+          "phone": "-"
+        },
+        {
+          "name": "Pydhonie",
+          "mobile": "8591098601",
+          "phone": "-"
+        }
+      ]
+    },
+    "D": {
+      "name": "D Ward",
+      "phone": "– 23861426-29, 23840403",
+      "control_room": {
+        "numbers": [],
+        "mobile": "9136080219"
+      },
+      "ac": {
+        "name": "Manish Valanju",
+        "mobile": "8657488916",
+        "office": "23810396, 23865201"
+      },
+      "dmc": {
+        "name": "Dr Sangita Hasnale",
+        "mobile": "9167203779"
+      },
+      "fire_stations": [
+        {
+          "name": "Gowalia Tank",
+          "mobile": "9867922285",
+          "phone": "23806001"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Gamdevi",
+          "mobile": "8 9 76947211",
+          "phone": "23803505 23841793"
+        },
+        {
+          "name": "Tardeo",
+          "mobile": "8976947218",
+          "phone": "23525527 23512109"
+        },
+        {
+          "name": "Malabar Hill",
+          "mobile": "8 9 7 6 947212",
+          "phone": "23635513 23635517"
+        },
+        {
+          "name": "Nagapada",
+          "mobile": "8976947219",
+          "phone": "23092293"
+        },
+        {
+          "name": "Dr D B Marg",
+          "mobile": "8976947209",
+          "phone": "23870181 23867873"
+        },
+        {
+          "name": "V P Road",
+          "mobile": "8976947210",
+          "phone": "23872525 23821312"
+        },
+        {
+          "name": "Tardeo",
+          "mobile": "9870102783",
+          "phone": "24691628"
+        },
+        {
+          "name": "Nagpada",
+          "mobile": "9922995983",
+          "phone": "24691630"
+        },
+        {
+          "name": "Malbar Hill",
+          "mobile": "",
+          "phone": "9619942042"
+        }
+      ]
+    },
+    "E": {
+      "name": "E Ward",
+      "phone": "– 23081471",
+      "control_room": {
+        "numbers": [
+          "23014000"
+        ],
+        "mobile": "9930762131"
+      },
+      "ac": {
+        "name": "Rohit Trivedi",
+        "mobile": "9821179377",
+        "office": "23083695"
+      },
+      "dmc": {
+        "name": "Dr Sangita Hasnale",
+        "mobile": "9167203779"
+      },
+      "fire_stations": [
+        {
+          "name": "Byculla",
+          "mobile": "9664640090",
+          "phone": "23076111-13"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Name",
+          "mobile": "",
+          "phone": "Mobile"
+        },
+        {
+          "name": "Byculla",
+          "mobile": "8976947221",
+          "phone": "23755264"
+        },
+        {
+          "name": "Agripada",
+          "mobile": "8976947220",
+          "phone": "23070532,23078213"
+        },
+        {
+          "name": "Nagpada",
+          "mobile": "8976947219",
+          "phone": "23092293, 23078109 23004605"
+        },
+        {
+          "name": "Sir J J Road",
+          "mobile": "8976947181",
+          "phone": "23748200, 23738706"
+        },
+        {
+          "name": "Kalachowky",
+          "mobile": "8976947226",
+          "phone": "23757357, 23754128"
+        },
+        {
+          "name": "Sewree",
+          "mobile": "8976947217",
+          "phone": "9930453464"
+        }
+      ]
+    },
+    "F/South": {
+      "name": "F/South Ward",
+      "phone": "24134545",
+      "control_room": {
+        "numbers": [
+          "24166093"
+        ],
+        "mobile": ""
+      },
+      "ac": {
+        "name": "Mahesh Patil",
+        "mobile": "9151314141",
+        "office": "24134560, 24182868, 24186246"
+      },
+      "dmc": {
+        "name": "Prashant Sapkale",
+        "mobile": "9167001155"
+      },
+      "fire_stations": [
+        {
+          "name": "Dadar",
+          "mobile": "9967029487",
+          "phone": "24134200"
+        },
+        {
+          "name": "Sewree",
+          "mobile": "8652852299",
+          "phone": "23775756"
+        },
+        {
+          "name": "Shivaji Park",
+          "mobile": "9967929005",
+          "phone": "2447203"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Bhoiwada",
+          "mobile": "8976947225",
+          "phone": "20847278, 24144220"
+        },
+        {
+          "name": "Kalachowki",
+          "mobile": "8976947226",
+          "phone": "23757357,23754128"
+        },
+        {
+          "name": "R A Kidwai Marg",
+          "mobile": "8976947228",
+          "phone": "24185618, 24186836"
+        },
+        {
+          "name": "Sewree",
+          "mobile": "8976947217",
+          "phone": "9930453464"
+        },
+        {
+          "name": "Bhoiwada",
+          "mobile": "8976952534",
+          "phone": "2224691631"
+        }
+      ]
+    },
+    "F/North": {
+      "name": "F/North Ward",
+      "phone": "– 24024353",
+      "control_room": {
+        "numbers": [],
+        "mobile": "9619617022"
+      },
+      "ac": {
+        "name": "Arun Kshirsagar",
+        "mobile": "8928602727",
+        "office": "22014022, 22055450, 22074966"
+      },
+      "dmc": {
+        "name": "Prashant Sapkale",
+        "mobile": "9167001155"
+      },
+      "fire_stations": [
+        {
+          "name": "Wadala",
+          "mobile": "7045694343",
+          "phone": "24132058/ 60/ 62"
+        },
+        {
+          "name": "Raoli Camp",
+          "mobile": "9969523819",
+          "phone": "24077841"
+        },
+        {
+          "name": "Dadar",
+          "mobile": "9967029487",
+          "phone": "24134200"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Sion",
+          "mobile": "8976947229",
+          "phone": "24031376, 24026307"
+        },
+        {
+          "name": "Matunga",
+          "mobile": "8976947227",
+          "phone": "24014732"
+        },
+        {
+          "name": "Antop Hill",
+          "mobile": "8976947231",
+          "phone": "24071784, 24074447"
+        },
+        {
+          "name": "Rafi Ahmed Kidwai Road",
+          "mobile": "8976947228",
+          "phone": "24185618, 24186836"
+        },
+        {
+          "name": "Wadala T T",
+          "mobile": "8976947232",
+          "phone": "24036645, 24036646"
+        },
+        {
+          "name": "Wadala",
+          "mobile": "8976947216",
+          "phone": "24111798"
+        }
+      ]
+    },
+    "G/South": {
+      "name": "G/South Ward",
+      "phone": "– 65193100",
+      "control_room": {
+        "numbers": [
+          "65193111"
+        ],
+        "mobile": "9326972512"
+      },
+      "ac": {
+        "name": "Swapnaja Kshirsagar",
+        "mobile": "9137342343",
+        "office": "24223741, 24305124, 24306033"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Worli",
+          "mobile": "8850222908",
+          "phone": "24300178"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "N M Joshi Marg",
+          "mobile": "8976947224",
+          "phone": "23011294 23080646"
+        },
+        {
+          "name": "Worli",
+          "mobile": "8976947223",
+          "phone": "24939352 24948284"
+        }
+      ]
+    },
+    "G/North": {
+      "name": "G/North Ward",
+      "phone": "– 69517800",
+      "control_room": {
+        "numbers": [
+          "69517888"
+        ],
+        "mobile": "8779293609"
+      },
+      "ac": {
+        "name": "Vinayak Vispute",
+        "mobile": "9322906840",
+        "office": "24300513, 69517800, 69517801"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Shivaji Park",
+          "mobile": "9082689248 9967929005",
+          "phone": "24457203"
+        },
+        {
+          "name": "Dharavi",
+          "mobile": "8425999616",
+          "phone": "-"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Dadar",
+          "mobile": "8976947233",
+          "phone": "24227229"
+        },
+        {
+          "name": "Shivaji Park",
+          "mobile": "8976947234",
+          "phone": "24229059"
+        },
+        {
+          "name": "Mahim",
+          "mobile": "8976947235",
+          "phone": "24453833, 24456237"
+        },
+        {
+          "name": "Dharavi",
+          "mobile": "8976947950",
+          "phone": "24073988, 24074368"
+        },
+        {
+          "name": "Shahu Nagar",
+          "mobile": "8976947236",
+          "phone": "24073328"
+        }
+      ]
+    },
+    "H/East": {
+      "name": "H/East Ward",
+      "phone": "– 2613 8900",
+      "control_room": {
+        "numbers": [],
+        "mobile": "9082734623"
+      },
+      "ac": {
+        "name": "Mrudula Ande",
+        "mobile": "8879558851",
+        "office": "26138900, 26182217, 26182219"
+      },
+      "dmc": {
+        "name": "Vishwas Mote",
+        "mobile": "9167494003"
+      },
+      "fire_stations": [
+        {
+          "name": "Bandra Kurla Complex",
+          "mobile": "8779881029",
+          "phone": "26522426"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Vakola",
+          "mobile": "8976947972",
+          "phone": "26682756"
+        },
+        {
+          "name": "Nirmal Nagar",
+          "mobile": "8976947975",
+          "phone": "26479372"
+        },
+        {
+          "name": "Kherwadi",
+          "mobile": "8976947974",
+          "phone": "26570877"
+        },
+        {
+          "name": "BKC",
+          "mobile": "8976951976",
+          "phone": "26504481 26504482"
+        }
+      ]
+    },
+    "H/West": {
+      "name": "H/West Ward",
+      "phone": "–26054195, 26047153, 26440120",
+      "control_room": {
+        "numbers": [],
+        "mobile": "8591561505"
+      },
+      "ac": {
+        "name": "Dinesh Pallewad",
+        "mobile": "8793228252",
+        "office": "26440120"
+      },
+      "dmc": {
+        "name": "Vishwas Mote",
+        "mobile": "9167494003"
+      },
+      "fire_stations": [
+        {
+          "name": "Bandra",
+          "mobile": "9967026466",
+          "phone": "26435206"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Bandra S",
+          "mobile": "8976951979",
+          "phone": "26423122"
+        },
+        {
+          "name": "Khar S",
+          "mobile": "8976951980",
+          "phone": "26496030 26498645"
+        },
+        {
+          "name": "Santacruz Y",
+          "mobile": "8976951981",
+          "phone": "26493139 26492972"
+        }
+      ]
+    },
+    "K/East": {
+      "name": "K/East Ward",
+      "phone": "– 69186700",
+      "control_room": {
+        "numbers": [
+          "26847000"
+        ],
+        "mobile": "8169251138"
+      },
+      "ac": {
+        "name": "Nitin Shukla",
+        "mobile": "9930449885",
+        "office": "26835814, 26840986"
+      },
+      "dmc": {
+        "name": "Vishwas Mote",
+        "mobile": "9167494003"
+      },
+      "fire_stations": [
+        {
+          "name": "Vile Parle",
+          "mobile": "9820068831",
+          "phone": "26112121"
+        },
+        {
+          "name": "Marol",
+          "mobile": "8097642743",
+          "phone": "29200940/41"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Andheri",
+          "mobile": "8976952149",
+          "phone": "26831562"
+        },
+        {
+          "name": "Vile Parle",
+          "mobile": "8976947973",
+          "phone": "26117317, 26112813"
+        },
+        {
+          "name": "Sahar",
+          "mobile": "9892511469",
+          "phone": "26817485"
+        },
+        {
+          "name": "Jogeshwari",
+          "mobile": "9876952044",
+          "phone": "28221672, 28210763"
+        },
+        {
+          "name": "Meghwadi",
+          "mobile": "8976952043",
+          "phone": "28244138"
+        },
+        {
+          "name": "Airport",
+          "mobile": "8976951977",
+          "phone": "26156309, 26156921"
+        },
+        {
+          "name": "MIDC",
+          "mobile": "8976952150",
+          "phone": "28394205, 28368352"
+        },
+        {
+          "name": "Marol, opp- MIDC S police station, ( Andheri (E)",
+          "mobile": "9323552945",
+          "phone": "30094340"
+        }
+      ]
+    },
+    "K/West": {
+      "name": "K/West Ward",
+      "phone": "- 26237932",
+      "control_room": {
+        "numbers": [],
+        "mobile": "8928443696"
+      },
+      "ac": {
+        "name": "Chakarapani Alle",
+        "mobile": "9833815519",
+        "office": "26232969, 26239131, 26239202, 26719726"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Andheri",
+          "mobile": "9920415101",
+          "phone": "26205301"
+        },
+        {
+          "name": "Amol Khanolkar",
+          "mobile": "",
+          "phone": ""
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Juhu",
+          "mobile": "8976951982",
+          "phone": "26184432, 26183856"
+        },
+        {
+          "name": "Santacruz",
+          "mobile": "8976951981",
+          "phone": "26493139, 26492972"
+        },
+        {
+          "name": "D N Nagar",
+          "mobile": "8976951983",
+          "phone": "26304002 26303893"
+        },
+        {
+          "name": "Versova",
+          "mobile": "8976952040",
+          "phone": "26304812"
+        },
+        {
+          "name": "Oshiwara",
+          "mobile": "8976952041",
+          "phone": "26323862"
+        },
+        {
+          "name": "Amboli",
+          "mobile": "8976952042",
+          "phone": "26762001, 26762002"
+        }
+      ]
+    },
+    "P/South": {
+      "name": "P/South Ward",
+      "phone": "– 69747000, 28721186",
+      "control_room": {
+        "numbers": [
+          "28727000"
+        ],
+        "mobile": "8879188284"
+      },
+      "ac": {
+        "name": "Ajay Patane",
+        "mobile": "9967297294",
+        "office": "28721186, 28722133, 69747000"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Goregaon (W) S",
+          "mobile": "8898861524",
+          "phone": "28712869"
+        },
+        {
+          "name": "Chincholi V",
+          "mobile": "",
+          "phone": "9819607556"
+        },
+        {
+          "name": "P Dindoshi A",
+          "mobile": "9821210672 9920383441",
+          "phone": "28406729"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Goregaon",
+          "mobile": "8976952151",
+          "phone": "28721900 28723252"
+        },
+        {
+          "name": "Aarey Road",
+          "mobile": "8976952425",
+          "phone": "29272485"
+        },
+        {
+          "name": "Dindoshi",
+          "mobile": "8976952422",
+          "phone": "28770781 28786300"
+        },
+        {
+          "name": "Vanrai",
+          "mobile": "8976952423",
+          "phone": "26862933"
+        },
+        {
+          "name": "Bangur Nagar",
+          "mobile": "8976952152",
+          "phone": "28769390 28769391"
+        },
+        {
+          "name": "Malad",
+          "mobile": "8976952415",
+          "phone": "28821147"
+        }
+      ]
+    },
+    "P/North": {
+      "name": "P/North Ward",
+      "phone": "",
+      "control_room": {
+        "numbers": [
+          "28826000"
+        ],
+        "mobile": "9082464817"
+      },
+      "ac": {
+        "name": "Kundan Valvi",
+        "mobile": "7208859991",
+        "office": "28804990, 29994201"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Malad",
+          "mobile": "8652288891 9869432826",
+          "phone": "28071010"
+        },
+        {
+          "name": "Chincholi",
+          "mobile": "9819607556",
+          "phone": "28769101"
+        },
+        {
+          "name": "Dindoshi",
+          "mobile": "9821210672",
+          "phone": "28406729"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Malad",
+          "mobile": "8976952415",
+          "phone": "28821147"
+        },
+        {
+          "name": "Malvani",
+          "mobile": "8976952614",
+          "phone": "28827557"
+        },
+        {
+          "name": "Kurar village",
+          "mobile": "8976952427",
+          "phone": "28402911"
+        },
+        {
+          "name": "Dindoshi",
+          "mobile": "8976952422",
+          "phone": "28770781 28786300"
+        },
+        {
+          "name": "Bangur Nagar Malad (W)",
+          "mobile": "8976952152",
+          "phone": "28769390 28769391"
+        }
+      ]
+    },
+    "R/South": {
+      "name": "R/South Ward",
+      "phone": "– 28056000",
+      "control_room": {
+        "numbers": [
+          "28054788"
+        ],
+        "mobile": "7045627145"
+      },
+      "ac": {
+        "name": "Manish Salvi",
+        "mobile": "9930879767",
+        "office": "28056000, 28065185, 28615955"
+      },
+      "dmc": {
+        "name": "Sanjay Kurhade",
+        "mobile": "9167203777"
+      },
+      "fire_stations": [
+        {
+          "name": "Kandivali",
+          "mobile": "8693082777",
+          "phone": "28050101"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Kandivali-W S V Road",
+          "mobile": "8976952417",
+          "phone": "28056603"
+        },
+        {
+          "name": "Charkop",
+          "mobile": "8976952418",
+          "phone": "28676581"
+        },
+        {
+          "name": "Samata Nagar Kandivali -E",
+          "mobile": "8976952426",
+          "phone": "28841935 28876119"
+        }
+      ]
+    },
+    "R/Central": {
+      "name": "R/Central Ward",
+      "phone": "- 28931342-45, 28946000",
+      "control_room": {
+        "numbers": [],
+        "mobile": "7208536610"
+      },
+      "ac": {
+        "name": "Sandhya Nandedkar",
+        "mobile": "9167833141",
+        "office": "28911663, 28912396, 28946000"
+      },
+      "dmc": {
+        "name": "Sanjay Kurhade",
+        "mobile": "9167203773"
+      },
+      "fire_stations": [
+        {
+          "name": "Borivali",
+          "mobile": "7021223618",
+          "phone": "28602847"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Borivali",
+          "mobile": "9821416121",
+          "phone": "28930145"
+        },
+        {
+          "name": "MHB Colony",
+          "mobile": "8976952420",
+          "phone": "28677401"
+        },
+        {
+          "name": "Gorai Gaon",
+          "mobile": "8976952421",
+          "phone": "28451828"
+        },
+        {
+          "name": "Kasturba Road",
+          "mobile": "9870108466",
+          "phone": "28657919"
+        },
+        {
+          "name": "Charkop Kandivali (W)",
+          "mobile": "9594871133",
+          "phone": "28676581"
+        },
+        {
+          "name": "Kandivali (W)",
+          "mobile": "8976952417",
+          "phone": "28050904"
+        },
+        {
+          "name": "Dahisar",
+          "mobile": "8976952431",
+          "phone": "28284024"
+        },
+        {
+          "name": "Near National Park, Western Express HighWay, Borivali -E,",
+          "mobile": "9821945474",
+          "phone": "-"
+        }
+      ]
+    },
+    "R/North": {
+      "name": "R/North Ward",
+      "phone": "- 28920254",
+      "control_room": {
+        "numbers": [
+          "28936000"
+        ],
+        "mobile": "9326404097"
+      },
+      "ac": {
+        "name": "Nainish Vengurlekar",
+        "mobile": "9679071177",
+        "office": "28920254, 28924894"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Dahisar S V Road Fire Station (Sr S O)",
+          "mobile": "9930646040",
+          "phone": "28977702"
+        },
+        {
+          "name": "Kandarpada Fire Station (Sr S O)",
+          "mobile": "8898020162",
+          "phone": "20891126"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Dahisar",
+          "mobile": "8976952431",
+          "phone": "28284024 28971654"
+        },
+        {
+          "name": "Maharashtra Housing Board, Colony",
+          "mobile": "8976952420",
+          "phone": "28677402 28679323"
+        }
+      ]
+    },
+    "L": {
+      "name": "L Ward",
+      "phone": "- 26505103, 26505107",
+      "control_room": {
+        "numbers": [
+          "26505109"
+        ],
+        "mobile": "8652750405"
+      },
+      "ac": {
+        "name": "Dhanaji Herlekar (i/c)",
+        "mobile": "9552756123, 9867474477",
+        "office": "26503057, 26503104, 26505103"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Kurla Kamani",
+          "mobile": "9137915183 9702045299",
+          "phone": "25039200"
+        },
+        {
+          "name": "Marol",
+          "mobile": "8097642743",
+          "phone": "29200940"
+        },
+        {
+          "name": "Chembur",
+          "mobile": "9768126196",
+          "phone": "25224824"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Kurla",
+          "mobile": "8976947237",
+          "phone": "26509024 26500478"
+        },
+        {
+          "name": "Sakinaka",
+          "mobile": "8976952045",
+          "phone": "28474411"
+        },
+        {
+          "name": "Neharu Nagar",
+          "mobile": "8976947954",
+          "phone": "25244767 25244101"
+        },
+        {
+          "name": "Vinoba Bhave Nagar",
+          "mobile": "8976947951",
+          "phone": "26500025"
+        },
+        {
+          "name": "Chunabhatti",
+          "mobile": "8976947955",
+          "phone": "24050084/86"
+        },
+        {
+          "name": "Ghatkopar",
+          "mobile": "8976947964",
+          "phone": "25153543"
+        },
+        {
+          "name": "Powai",
+          "mobile": "8976952046",
+          "phone": "25702690"
+        },
+        {
+          "name": "Sakinaka",
+          "mobile": "9823826669",
+          "phone": "28471636"
+        },
+        {
+          "name": "Kurla",
+          "mobile": "7977706899",
+          "phone": "26528124"
+        },
+        {
+          "name": "Suman Nagar",
+          "mobile": "",
+          "phone": "9821218190"
+        },
+        {
+          "name": "Chembur",
+          "mobile": "",
+          "phone": "9702311169"
+        }
+      ]
+    },
+    "M/East": {
+      "name": "M/East Ward",
+      "phone": "– 25502270-78",
+      "control_room": {
+        "numbers": [
+          "25558789"
+        ],
+        "mobile": "8850685975"
+      },
+      "ac": {
+        "name": "Ujwal Ingole",
+        "mobile": "9082743862",
+        "office": "25502270, 25502280"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Mankhurd",
+          "mobile": "9860069965",
+          "phone": "--"
+        },
+        {
+          "name": "Deonar",
+          "mobile": "8652773929",
+          "phone": "25563391"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Deonar",
+          "mobile": "8976947961",
+          "phone": "25568682"
+        },
+        {
+          "name": "Govandi",
+          "mobile": "8976947953",
+          "phone": "25562172 25562173"
+        },
+        {
+          "name": "Shivaji Nagar",
+          "mobile": "8976947962",
+          "phone": "25500506 25560402"
+        },
+        {
+          "name": "Trombay",
+          "mobile": "8976947956",
+          "phone": "25481876 25480166"
+        },
+        {
+          "name": "Mankhurd",
+          "mobile": "9821945473",
+          "phone": "--"
+        },
+        {
+          "name": "RCF",
+          "mobile": "8976947957",
+          "phone": "25541991 25541690"
+        }
+      ]
+    },
+    "M/West": {
+      "name": "M/West Ward",
+      "phone": "– 25281929",
+      "control_room": {
+        "numbers": [
+          "25284000"
+        ],
+        "mobile": "8591630619"
+      },
+      "ac": {
+        "name": "Shankar Bhosale",
+        "mobile": "9833861575",
+        "office": "25270148, 25281994"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Chembur",
+          "mobile": "9768126196",
+          "phone": "25224824 8793377101"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Chembur",
+          "mobile": "8976947952",
+          "phone": "25232044 25221613"
+        },
+        {
+          "name": "Chunabhatti",
+          "mobile": "8976947955",
+          "phone": "24050084 24050086"
+        },
+        {
+          "name": "Nehru Nagar",
+          "mobile": "8976947954",
+          "phone": "25244767 25224101"
+        },
+        {
+          "name": "Tilak Nagar",
+          "mobile": "8976947963",
+          "phone": "25240242 25226248"
+        },
+        {
+          "name": "RCF",
+          "mobile": "8976947957",
+          "phone": "25541991 25541691"
+        }
+      ]
+    },
+    "N": {
+      "name": "N Ward",
+      "phone": "– 25010161-65",
+      "control_room": {
+        "numbers": [],
+        "mobile": "7039704506"
+      },
+      "ac": {
+        "name": "Gajanan Bellale",
+        "mobile": "8424046715",
+        "office": "25010161, 25010788, 25012440"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Vikhroli",
+          "mobile": "9987594399",
+          "phone": "25170730"
+        },
+        {
+          "name": "Ghatkopar",
+          "mobile": "9022424954",
+          "phone": "25170730"
+        },
+        {
+          "name": "Kurla",
+          "mobile": "9702045299",
+          "phone": "25039200"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Ghatkopar",
+          "mobile": "8976947964",
+          "phone": "25153543"
+        },
+        {
+          "name": "Pant Nagar",
+          "mobile": "8976947965",
+          "phone": "25013624 21028914"
+        },
+        {
+          "name": "Park Site",
+          "mobile": "8976947967",
+          "phone": "25786518"
+        },
+        {
+          "name": "Tilak Nagar",
+          "mobile": "8976947963",
+          "phone": "25240242"
+        },
+        {
+          "name": "Chembur",
+          "mobile": "8976947952",
+          "phone": "25232044 25221613"
+        }
+      ]
+    },
+    "S": {
+      "name": "S Ward",
+      "phone": "– 69365000",
+      "control_room": {
+        "numbers": [
+          "69365002"
+        ],
+        "mobile": "8104299691"
+      },
+      "ac": {
+        "name": "Alka Sasane",
+        "mobile": "9930040322",
+        "office": "25947520, 25948588"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Mulund",
+          "mobile": "8 1 0 8 281115",
+          "phone": "2 5 6 8 7 6 3 7"
+        },
+        {
+          "name": "Vikhroli",
+          "mobile": "7977844535",
+          "phone": "25170730"
+        },
+        {
+          "name": "Gavanpada",
+          "mobile": "9892414115",
+          "phone": "25639191"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Vikhroli",
+          "mobile": "8976947966",
+          "phone": "25782240, 25782189"
+        },
+        {
+          "name": "Vikhroli Parksite",
+          "mobile": "8976947967",
+          "phone": "25786518"
+        },
+        {
+          "name": "Kanjurmarg",
+          "mobile": "8976947969",
+          "phone": "25782636, 25782637"
+        },
+        {
+          "name": "Bhandup",
+          "mobile": "8976947968",
+          "phone": "25952171, 25961971"
+        },
+        {
+          "name": "Powai",
+          "mobile": "8976952046",
+          "phone": "25702690"
+        }
+      ]
+    },
+    "T": {
+      "name": "T Ward",
+      "phone": "– 25645289-96, 25622387",
+      "control_room": {
+        "numbers": [
+          "25694000"
+        ],
+        "mobile": "7977559852"
+      },
+      "ac": {
+        "name": "Yogita Kolhe",
+        "mobile": "9975499193",
+        "office": "25624925, 25645291"
+      },
+      "dmc": {
+        "name": "",
+        "mobile": ""
+      },
+      "fire_stations": [
+        {
+          "name": "Mulund (W)",
+          "mobile": "8108281115",
+          "phone": "25687637"
+        },
+        {
+          "name": "Gavanpada (E)",
+          "mobile": "9820777487",
+          "phone": "25639191"
+        }
+      ],
+      "police_stations": [
+        {
+          "name": "Navghar Mulund (E)",
+          "mobile": "8976947971",
+          "phone": "25637314 25636368"
+        },
+        {
+          "name": "Mulund (W)",
+          "mobile": "8976947970",
+          "phone": "25684535"
+        }
+      ]
+    }
+  }
+}

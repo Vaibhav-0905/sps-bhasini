@@ -1,0 +1,2272 @@
+[
+    {
+        "id": "general",
+        "name": "General Call Analysis",
+        "description": "Default broad analysis suitable for any call type — sentiment, intent, outcome, agent performance.",
+        "keywords": {
+            "positive": [
+                "yes",
+                "sure",
+                "okay",
+                "ok",
+                "great",
+                "good",
+                "happy",
+                "interested",
+                "thanks",
+                "thank",
+                "appreciate",
+                "perfect",
+                "wonderful",
+                "excellent",
+                "absolutely",
+                "definitely",
+                "of course",
+                "please",
+                "helpful",
+                "love",
+                "agree",
+                "understood",
+                "fine",
+                "right",
+                "correct",
+                "haan",
+                "theek",
+                "bilkul",
+                "shukriya",
+                "dhanyawad"
+            ],
+            "negative": [
+                "no",
+                "not",
+                "don't",
+                "cant",
+                "cannot",
+                "won't",
+                "never",
+                "refuse",
+                "angry",
+                "upset",
+                "frustrated",
+                "disappointed",
+                "wrong",
+                "bad",
+                "terrible",
+                "stop",
+                "quit",
+                "leave",
+                "problem",
+                "issue",
+                "complaint",
+                "unhappy",
+                "nahi",
+                "nahin",
+                "mat",
+                "band"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "information_request",
+                "keywords": [
+                    "information",
+                    "details",
+                    "tell me",
+                    "explain",
+                    "describe",
+                    "what is",
+                    "how does",
+                    "batao",
+                    "jaankari"
+                ]
+            },
+            {
+                "intent": "confirmation",
+                "keywords": [
+                    "confirm",
+                    "confirmed",
+                    "sure",
+                    "yes",
+                    "done",
+                    "okay",
+                    "agreed",
+                    "pakka"
+                ]
+            },
+            {
+                "intent": "objection",
+                "keywords": [
+                    "busy",
+                    "not interested",
+                    "later",
+                    "call back",
+                    "no time",
+                    "abhi nahi",
+                    "baad mein"
+                ]
+            },
+            {
+                "intent": "complaint",
+                "keywords": [
+                    "complaint",
+                    "problem",
+                    "issue",
+                    "wrong",
+                    "error",
+                    "not working",
+                    "shikayat",
+                    "dikkat"
+                ]
+            },
+            {
+                "intent": "disconnection_request",
+                "keywords": [
+                    "hang up",
+                    "end call",
+                    "bye",
+                    "goodbye",
+                    "stop calling",
+                    "remove",
+                    "bandh karo"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "positive_resolution",
+                "label": "Positive Resolution",
+                "keywords": [
+                    "yes",
+                    "sure",
+                    "i will",
+                    "okay i agree",
+                    "let's do it",
+                    "sounds good",
+                    "thank you"
+                ]
+            },
+            {
+                "outcome": "callback_requested",
+                "label": "Callback Requested",
+                "keywords": [
+                    "call back",
+                    "call me later",
+                    "try again",
+                    "not now",
+                    "some other time",
+                    "baad mein call"
+                ]
+            },
+            {
+                "outcome": "not_interested",
+                "label": "Not Interested",
+                "keywords": [
+                    "not interested",
+                    "no thank you",
+                    "remove me",
+                    "don't call",
+                    "stop calling"
+                ]
+            },
+            {
+                "outcome": "info_provided",
+                "label": "Information Provided",
+                "keywords": [
+                    "i see",
+                    "i understand",
+                    "got it",
+                    "okay thank you",
+                    "thanks for the info",
+                    "will think"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "General Inquiry": [
+                "question",
+                "ask",
+                "tell me",
+                "explain",
+                "information",
+                "details",
+                "query"
+            ],
+            "Pricing & Costs": [
+                "price",
+                "cost",
+                "fee",
+                "amount",
+                "charge",
+                "rate",
+                "paisa",
+                "bhaav"
+            ],
+            "Scheduling": [
+                "schedule",
+                "appointment",
+                "time",
+                "date",
+                "available",
+                "slot",
+                "samay",
+                "kab"
+            ],
+            "Support & Help": [
+                "help",
+                "support",
+                "assist",
+                "fix",
+                "resolve",
+                "solution",
+                "sahayata"
+            ]
+        }
+    },
+    {
+        "id": "banking",
+        "name": "Banking & Financial Services",
+        "description": "Optimized for banking calls — account inquiries, fraud alerts, transactions, KYC, card issues.",
+        "keywords": {
+            "positive": [
+                "verified",
+                "confirmed",
+                "secure",
+                "approved",
+                "resolved",
+                "processed",
+                "activated",
+                "thank you",
+                "helpful",
+                "satisfied",
+                "cleared",
+                "successful",
+                "done",
+                "agree",
+                "yes",
+                "sure",
+                "okay"
+            ],
+            "negative": [
+                "fraud",
+                "unauthorized",
+                "blocked",
+                "declined",
+                "rejected",
+                "suspicious",
+                "stolen",
+                "hacked",
+                "frozen",
+                "overcharged",
+                "deducted",
+                "error",
+                "wrong",
+                "not working",
+                "failed",
+                "complaint",
+                "angry",
+                "frustrated"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "account_inquiry",
+                "keywords": [
+                    "account",
+                    "balance",
+                    "statement",
+                    "transaction",
+                    "transfer",
+                    "khata",
+                    "rashi"
+                ]
+            },
+            {
+                "intent": "fraud_report",
+                "keywords": [
+                    "fraud",
+                    "unauthorized",
+                    "suspicious",
+                    "stolen",
+                    "hacked",
+                    "unknown transaction",
+                    "not done by me",
+                    "dhokha"
+                ]
+            },
+            {
+                "intent": "card_issue",
+                "keywords": [
+                    "card",
+                    "debit card",
+                    "credit card",
+                    "atm",
+                    "blocked",
+                    "expired",
+                    "new card",
+                    "pin",
+                    "cvv"
+                ]
+            },
+            {
+                "intent": "loan_inquiry",
+                "keywords": [
+                    "loan",
+                    "emi",
+                    "interest rate",
+                    "principal",
+                    "repayment",
+                    "pre-closure",
+                    "karz",
+                    "byaj"
+                ]
+            },
+            {
+                "intent": "kyc_update",
+                "keywords": [
+                    "kyc",
+                    "aadhar",
+                    "pan",
+                    "document",
+                    "verification",
+                    "update",
+                    "identity",
+                    "pehchaan"
+                ]
+            },
+            {
+                "intent": "net_banking",
+                "keywords": [
+                    "net banking",
+                    "online banking",
+                    "mobile banking",
+                    "app",
+                    "login",
+                    "password",
+                    "otp"
+                ]
+            },
+            {
+                "intent": "complaint",
+                "keywords": [
+                    "complaint",
+                    "grievance",
+                    "escalate",
+                    "manager",
+                    "ombudsman",
+                    "not resolved",
+                    "shikayat"
+                ]
+            },
+            {
+                "intent": "closure_request",
+                "keywords": [
+                    "close account",
+                    "cancel",
+                    "deactivate",
+                    "stop service",
+                    "band karo"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "issue_resolved",
+                "label": "Issue Resolved",
+                "keywords": [
+                    "resolved",
+                    "fixed",
+                    "done",
+                    "thank you",
+                    "working now",
+                    "sorted",
+                    "cleared"
+                ]
+            },
+            {
+                "outcome": "escalated",
+                "label": "Escalated to Higher Authority",
+                "keywords": [
+                    "escalate",
+                    "manager",
+                    "supervisor",
+                    "senior",
+                    "higher authority",
+                    "not satisfied"
+                ]
+            },
+            {
+                "outcome": "follow_up_needed",
+                "label": "Follow-up Required",
+                "keywords": [
+                    "call back",
+                    "follow up",
+                    "will check",
+                    "pending",
+                    "in process",
+                    "24 hours",
+                    "48 hours"
+                ]
+            },
+            {
+                "outcome": "complaint_filed",
+                "label": "Complaint Filed",
+                "keywords": [
+                    "complaint number",
+                    "reference number",
+                    "ticket",
+                    "complaint registered",
+                    "noted"
+                ]
+            },
+            {
+                "outcome": "verified",
+                "label": "Identity Verified & Assisted",
+                "keywords": [
+                    "verified",
+                    "confirmed identity",
+                    "yes that's me",
+                    "correct details"
+                ]
+            },
+            {
+                "outcome": "not_interested",
+                "label": "Service Declined",
+                "keywords": [
+                    "not interested",
+                    "no thanks",
+                    "don't want",
+                    "cancel",
+                    "remove"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Account Management": [
+                "account",
+                "balance",
+                "statement",
+                "passbook",
+                "mini statement",
+                "khata"
+            ],
+            "Transactions & Transfers": [
+                "transfer",
+                "neft",
+                "rtgs",
+                "imps",
+                "upi",
+                "transaction",
+                "payment",
+                "send money"
+            ],
+            "Cards & ATM": [
+                "card",
+                "atm",
+                "debit",
+                "credit",
+                "pin",
+                "block",
+                "unblock",
+                "limit"
+            ],
+            "Loans & EMI": [
+                "loan",
+                "emi",
+                "interest",
+                "principal",
+                "tenure",
+                "pre-closure",
+                "home loan",
+                "personal loan"
+            ],
+            "Fraud & Security": [
+                "fraud",
+                "unauthorized",
+                "otp",
+                "phishing",
+                "suspicious",
+                "security",
+                "hack"
+            ],
+            "KYC & Documents": [
+                "kyc",
+                "aadhar",
+                "pan",
+                "document",
+                "verification",
+                "update"
+            ],
+            "Digital Banking": [
+                "net banking",
+                "mobile app",
+                "upi",
+                "online",
+                "login",
+                "password"
+            ]
+        }
+    },
+    {
+        "id": "insurance",
+        "name": "Insurance",
+        "description": "Optimized for insurance calls — policy inquiries, claims, renewals, premium payments.",
+        "keywords": {
+            "positive": [
+                "covered",
+                "approved",
+                "settled",
+                "renewed",
+                "claimed",
+                "processed",
+                "thank you",
+                "satisfied",
+                "agree",
+                "yes",
+                "helpful",
+                "clear"
+            ],
+            "negative": [
+                "rejected",
+                "denied",
+                "not covered",
+                "lapsed",
+                "expired",
+                "overcharged",
+                "delay",
+                "pending",
+                "fraud",
+                "complaint",
+                "wrong",
+                "dispute",
+                "unhappy"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "claim_status",
+                "keywords": [
+                    "claim",
+                    "claim status",
+                    "claim number",
+                    "settlement",
+                    "dawa",
+                    "raashi"
+                ]
+            },
+            {
+                "intent": "policy_inquiry",
+                "keywords": [
+                    "policy",
+                    "coverage",
+                    "plan",
+                    "sum assured",
+                    "premium",
+                    "bima",
+                    "suraksha"
+                ]
+            },
+            {
+                "intent": "renewal",
+                "keywords": [
+                    "renew",
+                    "renewal",
+                    "lapsed",
+                    "expired",
+                    "premium due",
+                    "extend"
+                ]
+            },
+            {
+                "intent": "new_policy",
+                "keywords": [
+                    "new policy",
+                    "buy",
+                    "purchase",
+                    "enroll",
+                    "sign up",
+                    "interested in plan"
+                ]
+            },
+            {
+                "intent": "document_submission",
+                "keywords": [
+                    "document",
+                    "upload",
+                    "submit",
+                    "medical report",
+                    "proof",
+                    "form",
+                    "dastavez"
+                ]
+            },
+            {
+                "intent": "cancellation",
+                "keywords": [
+                    "cancel",
+                    "surrender",
+                    "close policy",
+                    "refund",
+                    "terminate",
+                    "band karo"
+                ]
+            },
+            {
+                "intent": "complaint",
+                "keywords": [
+                    "complaint",
+                    "grievance",
+                    "not resolved",
+                    "delay",
+                    "escalate",
+                    "shikayat"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "claim_approved",
+                "label": "Claim Approved/Processed",
+                "keywords": [
+                    "approved",
+                    "settled",
+                    "processed",
+                    "amount credited",
+                    "claim done"
+                ]
+            },
+            {
+                "outcome": "claim_pending",
+                "label": "Claim Pending Documents",
+                "keywords": [
+                    "document needed",
+                    "submit",
+                    "upload",
+                    "pending",
+                    "proof required"
+                ]
+            },
+            {
+                "outcome": "policy_renewed",
+                "label": "Policy Renewed",
+                "keywords": [
+                    "renewed",
+                    "paid premium",
+                    "active again",
+                    "extended"
+                ]
+            },
+            {
+                "outcome": "escalated",
+                "label": "Escalated",
+                "keywords": [
+                    "escalate",
+                    "manager",
+                    "supervisor",
+                    "not happy",
+                    "higher authority"
+                ]
+            },
+            {
+                "outcome": "info_provided",
+                "label": "Information Provided",
+                "keywords": [
+                    "understood",
+                    "clear",
+                    "got it",
+                    "will think",
+                    "thanks for info"
+                ]
+            },
+            {
+                "outcome": "cancelled",
+                "label": "Policy Cancelled",
+                "keywords": [
+                    "cancelled",
+                    "surrendered",
+                    "closed",
+                    "refund initiated"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Claims & Settlement": [
+                "claim",
+                "settlement",
+                "amount",
+                "hospital",
+                "cashless",
+                "reimbursement"
+            ],
+            "Policy Details": [
+                "policy",
+                "coverage",
+                "sum assured",
+                "rider",
+                "beneficiary",
+                "nominee"
+            ],
+            "Premium & Payment": [
+                "premium",
+                "payment",
+                "due date",
+                "grace period",
+                "auto-pay",
+                "emi"
+            ],
+            "Renewal & Lapse": [
+                "renewal",
+                "lapsed",
+                "expired",
+                "reinstate",
+                "extend"
+            ],
+            "Health & Medical": [
+                "medical",
+                "hospital",
+                "treatment",
+                "surgery",
+                "health check",
+                "report"
+            ],
+            "Documents & Process": [
+                "document",
+                "form",
+                "submit",
+                "upload",
+                "verification",
+                "kyc"
+            ]
+        }
+    },
+    {
+        "id": "debt_collection",
+        "name": "Debt Collection",
+        "description": "Optimized for debt/loan collection calls — payment reminders, settlement negotiations, compliance.",
+        "keywords": {
+            "positive": [
+                "will pay",
+                "agree",
+                "understood",
+                "settlement",
+                "arrange",
+                "can manage",
+                "pay today",
+                "transfer now",
+                "yes",
+                "sure",
+                "okay"
+            ],
+            "negative": [
+                "can't pay",
+                "no money",
+                "harassment",
+                "stop calling",
+                "not my debt",
+                "dispute",
+                "refuse",
+                "won't pay",
+                "legal",
+                "lawyer",
+                "court",
+                "angry",
+                "rude"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "payment_commitment",
+                "keywords": [
+                    "will pay",
+                    "pay today",
+                    "pay tomorrow",
+                    "arrange payment",
+                    "can manage",
+                    "transfer",
+                    "bhejunga"
+                ]
+            },
+            {
+                "intent": "payment_difficulty",
+                "keywords": [
+                    "can't pay",
+                    "no money",
+                    "financial problem",
+                    "hardship",
+                    "job loss",
+                    "medical",
+                    "paisa nahi"
+                ]
+            },
+            {
+                "intent": "dispute_debt",
+                "keywords": [
+                    "not my debt",
+                    "dispute",
+                    "wrong amount",
+                    "already paid",
+                    "not correct",
+                    "galat",
+                    "pehle de diya"
+                ]
+            },
+            {
+                "intent": "settlement_request",
+                "keywords": [
+                    "settlement",
+                    "one time",
+                    "reduce",
+                    "discount",
+                    "lower amount",
+                    "negotiate",
+                    "kam karo"
+                ]
+            },
+            {
+                "intent": "payment_plan",
+                "keywords": [
+                    "installment",
+                    "emi",
+                    "monthly",
+                    "plan",
+                    "split",
+                    "part payment",
+                    "thoda thoda"
+                ]
+            },
+            {
+                "intent": "cease_contact",
+                "keywords": [
+                    "stop calling",
+                    "harassment",
+                    "legal action",
+                    "lawyer",
+                    "don't call",
+                    "remove number",
+                    "bandh karo"
+                ]
+            },
+            {
+                "intent": "callback_request",
+                "keywords": [
+                    "call later",
+                    "busy now",
+                    "not a good time",
+                    "tomorrow",
+                    "next week",
+                    "baad mein"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "payment_secured",
+                "label": "Payment Commitment Secured",
+                "keywords": [
+                    "will pay",
+                    "paying now",
+                    "done transfer",
+                    "sending money",
+                    "arranged",
+                    "committed"
+                ]
+            },
+            {
+                "outcome": "settlement_agreed",
+                "label": "Settlement Agreed",
+                "keywords": [
+                    "settlement",
+                    "agreed amount",
+                    "one time payment",
+                    "reduced amount",
+                    "accept offer"
+                ]
+            },
+            {
+                "outcome": "payment_plan_set",
+                "label": "Payment Plan Arranged",
+                "keywords": [
+                    "installment",
+                    "emi",
+                    "monthly plan",
+                    "start from",
+                    "first payment"
+                ]
+            },
+            {
+                "outcome": "callback_scheduled",
+                "label": "Callback Scheduled",
+                "keywords": [
+                    "call back",
+                    "call tomorrow",
+                    "next week",
+                    "will arrange",
+                    "need time"
+                ]
+            },
+            {
+                "outcome": "refused",
+                "label": "Payment Refused",
+                "keywords": [
+                    "refuse",
+                    "won't pay",
+                    "can't pay",
+                    "not paying",
+                    "no way",
+                    "don't have money"
+                ]
+            },
+            {
+                "outcome": "disputed",
+                "label": "Debt Disputed",
+                "keywords": [
+                    "dispute",
+                    "not my debt",
+                    "wrong",
+                    "already paid",
+                    "proof",
+                    "validate"
+                ]
+            },
+            {
+                "outcome": "cease_requested",
+                "label": "Cease Contact Requested",
+                "keywords": [
+                    "stop calling",
+                    "harassment",
+                    "lawyer",
+                    "legal",
+                    "don't contact"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Outstanding Amount": [
+                "amount",
+                "balance",
+                "due",
+                "overdue",
+                "outstanding",
+                "principal",
+                "interest",
+                "penalty"
+            ],
+            "Payment Methods": [
+                "upi",
+                "neft",
+                "cash",
+                "card",
+                "bank transfer",
+                "online",
+                "cheque"
+            ],
+            "Settlement & Negotiation": [
+                "settlement",
+                "reduce",
+                "discount",
+                "negotiate",
+                "one time",
+                "waive"
+            ],
+            "Hardship & Circumstances": [
+                "job loss",
+                "medical",
+                "financial difficulty",
+                "family",
+                "emergency",
+                "problem"
+            ],
+            "Legal & Compliance": [
+                "legal",
+                "court",
+                "notice",
+                "credit score",
+                "cibil",
+                "report",
+                "rights"
+            ],
+            "Payment Schedule": [
+                "installment",
+                "monthly",
+                "weekly",
+                "emi",
+                "plan",
+                "date",
+                "deadline"
+            ]
+        }
+    },
+    {
+        "id": "sales",
+        "name": "Sales & Lead Conversion",
+        "description": "Optimized for outbound sales calls — lead qualification, product pitching, demo scheduling, objection handling.",
+        "keywords": {
+            "positive": [
+                "interested",
+                "tell me more",
+                "sounds good",
+                "let's do it",
+                "sign up",
+                "demo",
+                "pricing",
+                "schedule",
+                "yes",
+                "sure",
+                "great",
+                "love it",
+                "definitely",
+                "when can we start"
+            ],
+            "negative": [
+                "not interested",
+                "too expensive",
+                "already have",
+                "competitor",
+                "no budget",
+                "busy",
+                "don't need",
+                "waste of time",
+                "remove",
+                "stop"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "product_interest",
+                "keywords": [
+                    "interested",
+                    "tell me more",
+                    "how does it work",
+                    "features",
+                    "what can it do",
+                    "batao"
+                ]
+            },
+            {
+                "intent": "pricing_inquiry",
+                "keywords": [
+                    "price",
+                    "cost",
+                    "pricing",
+                    "plan",
+                    "package",
+                    "subscription",
+                    "how much",
+                    "kitna"
+                ]
+            },
+            {
+                "intent": "demo_request",
+                "keywords": [
+                    "demo",
+                    "trial",
+                    "try",
+                    "see it",
+                    "show me",
+                    "walkthrough",
+                    "dikhao"
+                ]
+            },
+            {
+                "intent": "competitor_mention",
+                "keywords": [
+                    "already using",
+                    "competitor",
+                    "alternative",
+                    "compared to",
+                    "vs",
+                    "switch from"
+                ]
+            },
+            {
+                "intent": "budget_concern",
+                "keywords": [
+                    "expensive",
+                    "budget",
+                    "affordable",
+                    "discount",
+                    "too much",
+                    "mehnga",
+                    "sasta"
+                ]
+            },
+            {
+                "intent": "decision_maker",
+                "keywords": [
+                    "boss",
+                    "manager",
+                    "team",
+                    "discuss",
+                    "approval",
+                    "decision",
+                    "check with"
+                ]
+            },
+            {
+                "intent": "objection",
+                "keywords": [
+                    "not interested",
+                    "no need",
+                    "already have",
+                    "happy with current",
+                    "don't want",
+                    "busy"
+                ]
+            },
+            {
+                "intent": "ready_to_buy",
+                "keywords": [
+                    "sign up",
+                    "let's start",
+                    "buy",
+                    "purchase",
+                    "onboard",
+                    "enroll",
+                    "when can we start"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "converted",
+                "label": "Converted / Deal Closed",
+                "keywords": [
+                    "sign up",
+                    "buy",
+                    "purchase",
+                    "let's do it",
+                    "start today",
+                    "ready",
+                    "agreed"
+                ]
+            },
+            {
+                "outcome": "demo_scheduled",
+                "label": "Demo Scheduled",
+                "keywords": [
+                    "demo",
+                    "schedule",
+                    "tomorrow",
+                    "next week",
+                    "show me",
+                    "book a call"
+                ]
+            },
+            {
+                "outcome": "warm_lead",
+                "label": "Warm Lead / Interested",
+                "keywords": [
+                    "interested",
+                    "tell me more",
+                    "send info",
+                    "email details",
+                    "sounds good",
+                    "will check"
+                ]
+            },
+            {
+                "outcome": "callback_requested",
+                "label": "Callback Requested",
+                "keywords": [
+                    "call back",
+                    "later",
+                    "busy now",
+                    "next week",
+                    "not a good time"
+                ]
+            },
+            {
+                "outcome": "not_interested",
+                "label": "Not Interested",
+                "keywords": [
+                    "not interested",
+                    "no thanks",
+                    "remove me",
+                    "happy with what we have"
+                ]
+            },
+            {
+                "outcome": "price_objection",
+                "label": "Price Objection Raised",
+                "keywords": [
+                    "too expensive",
+                    "no budget",
+                    "cheaper option",
+                    "can't afford",
+                    "discount needed"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Product & Features": [
+                "product",
+                "feature",
+                "solution",
+                "platform",
+                "tool",
+                "software",
+                "capability"
+            ],
+            "Pricing & Plans": [
+                "price",
+                "cost",
+                "plan",
+                "package",
+                "subscription",
+                "free trial",
+                "discount"
+            ],
+            "Demo & Trial": [
+                "demo",
+                "trial",
+                "walkthrough",
+                "pilot",
+                "poc",
+                "test"
+            ],
+            "Competition": [
+                "competitor",
+                "alternative",
+                "vs",
+                "compared",
+                "switch",
+                "current solution"
+            ],
+            "Implementation": [
+                "setup",
+                "onboarding",
+                "integration",
+                "timeline",
+                "how long",
+                "support"
+            ],
+            "ROI & Value": [
+                "roi",
+                "save",
+                "efficiency",
+                "reduce cost",
+                "benefit",
+                "value"
+            ]
+        }
+    },
+    {
+        "id": "healthcare",
+        "name": "Healthcare & Medical",
+        "description": "Optimized for healthcare calls — appointments, test results, prescription follow-ups, patient care.",
+        "keywords": {
+            "positive": [
+                "confirmed",
+                "available",
+                "booked",
+                "better",
+                "improving",
+                "normal",
+                "clear",
+                "thank you",
+                "yes",
+                "okay",
+                "agree",
+                "convenient"
+            ],
+            "negative": [
+                "cancel",
+                "pain",
+                "worse",
+                "abnormal",
+                "delayed",
+                "emergency",
+                "bleeding",
+                "fever",
+                "problem",
+                "worried",
+                "scared",
+                "not available"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "appointment_booking",
+                "keywords": [
+                    "appointment",
+                    "book",
+                    "schedule",
+                    "slot",
+                    "available",
+                    "doctor",
+                    "time",
+                    "dikhana",
+                    "milna"
+                ]
+            },
+            {
+                "intent": "appointment_reschedule",
+                "keywords": [
+                    "reschedule",
+                    "change",
+                    "postpone",
+                    "different time",
+                    "not available",
+                    "cancel",
+                    "badalna"
+                ]
+            },
+            {
+                "intent": "test_results",
+                "keywords": [
+                    "report",
+                    "result",
+                    "test",
+                    "lab",
+                    "blood test",
+                    "scan",
+                    "x-ray",
+                    "jaanch"
+                ]
+            },
+            {
+                "intent": "prescription_query",
+                "keywords": [
+                    "medicine",
+                    "prescription",
+                    "dosage",
+                    "tablet",
+                    "refill",
+                    "side effect",
+                    "davai"
+                ]
+            },
+            {
+                "intent": "symptom_report",
+                "keywords": [
+                    "pain",
+                    "fever",
+                    "cough",
+                    "headache",
+                    "not feeling well",
+                    "worse",
+                    "symptom",
+                    "dard",
+                    "bukhar"
+                ]
+            },
+            {
+                "intent": "billing_query",
+                "keywords": [
+                    "bill",
+                    "payment",
+                    "insurance",
+                    "cost",
+                    "fee",
+                    "charge",
+                    "cashless"
+                ]
+            },
+            {
+                "intent": "follow_up",
+                "keywords": [
+                    "follow up",
+                    "check up",
+                    "review",
+                    "next visit",
+                    "come back",
+                    "dobara"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "appointment_confirmed",
+                "label": "Appointment Confirmed",
+                "keywords": [
+                    "confirmed",
+                    "booked",
+                    "scheduled",
+                    "see you",
+                    "appointment set"
+                ]
+            },
+            {
+                "outcome": "appointment_rescheduled",
+                "label": "Appointment Rescheduled",
+                "keywords": [
+                    "rescheduled",
+                    "changed",
+                    "new time",
+                    "moved to",
+                    "updated"
+                ]
+            },
+            {
+                "outcome": "appointment_cancelled",
+                "label": "Appointment Cancelled",
+                "keywords": [
+                    "cancelled",
+                    "cancel",
+                    "won't come",
+                    "not coming"
+                ]
+            },
+            {
+                "outcome": "results_shared",
+                "label": "Results/Info Shared",
+                "keywords": [
+                    "normal",
+                    "report ready",
+                    "results are",
+                    "everything clear",
+                    "no issues"
+                ]
+            },
+            {
+                "outcome": "follow_up_scheduled",
+                "label": "Follow-up Scheduled",
+                "keywords": [
+                    "follow up",
+                    "come back",
+                    "next visit",
+                    "review appointment",
+                    "check again"
+                ]
+            },
+            {
+                "outcome": "referred",
+                "label": "Referred to Specialist",
+                "keywords": [
+                    "refer",
+                    "specialist",
+                    "another doctor",
+                    "higher center",
+                    "expert opinion"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Appointments": [
+                "appointment",
+                "book",
+                "schedule",
+                "slot",
+                "time",
+                "date",
+                "doctor",
+                "opd"
+            ],
+            "Test Results": [
+                "report",
+                "result",
+                "lab",
+                "blood",
+                "scan",
+                "pathology",
+                "radiology"
+            ],
+            "Medications": [
+                "medicine",
+                "prescription",
+                "tablet",
+                "dosage",
+                "refill",
+                "pharmacy"
+            ],
+            "Symptoms & Health": [
+                "pain",
+                "fever",
+                "symptom",
+                "condition",
+                "health",
+                "wellness"
+            ],
+            "Billing & Insurance": [
+                "bill",
+                "payment",
+                "insurance",
+                "cashless",
+                "cost",
+                "claim"
+            ],
+            "Follow-up Care": [
+                "follow up",
+                "recovery",
+                "post-op",
+                "diet",
+                "precaution",
+                "exercise"
+            ]
+        }
+    },
+    {
+        "id": "ecommerce",
+        "name": "E-commerce & Retail",
+        "description": "Optimized for e-commerce support — orders, deliveries, returns, refunds, product inquiries.",
+        "keywords": {
+            "positive": [
+                "received",
+                "delivered",
+                "perfect",
+                "happy",
+                "satisfied",
+                "love it",
+                "thank you",
+                "on time",
+                "good quality",
+                "recommend",
+                "yes",
+                "sure"
+            ],
+            "negative": [
+                "damaged",
+                "wrong",
+                "delayed",
+                "missing",
+                "defective",
+                "not received",
+                "poor quality",
+                "refund",
+                "return",
+                "complaint",
+                "disappointed",
+                "angry",
+                "fake"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "order_status",
+                "keywords": [
+                    "order",
+                    "where is",
+                    "tracking",
+                    "delivery",
+                    "shipped",
+                    "dispatch",
+                    "kahan hai",
+                    "order status"
+                ]
+            },
+            {
+                "intent": "return_request",
+                "keywords": [
+                    "return",
+                    "exchange",
+                    "replace",
+                    "send back",
+                    "wrong item",
+                    "vapas",
+                    "badalna"
+                ]
+            },
+            {
+                "intent": "refund_request",
+                "keywords": [
+                    "refund",
+                    "money back",
+                    "reimburse",
+                    "credit",
+                    "not received refund",
+                    "paisa vapas"
+                ]
+            },
+            {
+                "intent": "product_complaint",
+                "keywords": [
+                    "damaged",
+                    "defective",
+                    "broken",
+                    "not working",
+                    "poor quality",
+                    "fake",
+                    "kharab"
+                ]
+            },
+            {
+                "intent": "delivery_issue",
+                "keywords": [
+                    "delayed",
+                    "not delivered",
+                    "wrong address",
+                    "missing",
+                    "lost",
+                    "late delivery"
+                ]
+            },
+            {
+                "intent": "product_inquiry",
+                "keywords": [
+                    "available",
+                    "stock",
+                    "size",
+                    "color",
+                    "variant",
+                    "price",
+                    "offer",
+                    "discount"
+                ]
+            },
+            {
+                "intent": "cancellation",
+                "keywords": [
+                    "cancel order",
+                    "don't want",
+                    "changed mind",
+                    "cancel",
+                    "remove order"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "issue_resolved",
+                "label": "Issue Resolved",
+                "keywords": [
+                    "resolved",
+                    "fixed",
+                    "sorted",
+                    "taken care",
+                    "done",
+                    "thank you"
+                ]
+            },
+            {
+                "outcome": "return_initiated",
+                "label": "Return/Exchange Initiated",
+                "keywords": [
+                    "return initiated",
+                    "pickup scheduled",
+                    "exchange approved",
+                    "send back"
+                ]
+            },
+            {
+                "outcome": "refund_processed",
+                "label": "Refund Processed",
+                "keywords": [
+                    "refund initiated",
+                    "money back",
+                    "credited",
+                    "refund in",
+                    "3-5 days"
+                ]
+            },
+            {
+                "outcome": "escalated",
+                "label": "Escalated",
+                "keywords": [
+                    "escalate",
+                    "supervisor",
+                    "manager",
+                    "not resolved",
+                    "unacceptable"
+                ]
+            },
+            {
+                "outcome": "order_confirmed",
+                "label": "Order Confirmed/Updated",
+                "keywords": [
+                    "confirmed",
+                    "updated",
+                    "will deliver",
+                    "on the way",
+                    "dispatched"
+                ]
+            },
+            {
+                "outcome": "cancelled",
+                "label": "Order Cancelled",
+                "keywords": [
+                    "cancelled",
+                    "cancel confirmed",
+                    "removed",
+                    "don't want anymore"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Order & Tracking": [
+                "order",
+                "tracking",
+                "shipped",
+                "dispatch",
+                "delivery date",
+                "estimated"
+            ],
+            "Returns & Exchange": [
+                "return",
+                "exchange",
+                "replace",
+                "pickup",
+                "send back",
+                "wrong product"
+            ],
+            "Refunds & Payment": [
+                "refund",
+                "money",
+                "payment",
+                "credit",
+                "coupon",
+                "wallet"
+            ],
+            "Product Quality": [
+                "quality",
+                "damaged",
+                "defective",
+                "broken",
+                "fake",
+                "not as shown"
+            ],
+            "Delivery": [
+                "delivery",
+                "address",
+                "courier",
+                "delayed",
+                "missing",
+                "lost package"
+            ],
+            "Offers & Pricing": [
+                "discount",
+                "offer",
+                "sale",
+                "coupon",
+                "price",
+                "deal"
+            ]
+        }
+    },
+    {
+        "id": "education",
+        "name": "Education & Enrollment",
+        "description": "Optimized for education calls — course inquiries, admissions, fee management, batch scheduling.",
+        "keywords": {
+            "positive": [
+                "interested",
+                "enroll",
+                "join",
+                "register",
+                "excited",
+                "sounds great",
+                "perfect",
+                "yes",
+                "absolutely",
+                "love to",
+                "sign up"
+            ],
+            "negative": [
+                "too expensive",
+                "not interested",
+                "already enrolled",
+                "no time",
+                "busy",
+                "drop out",
+                "cancel",
+                "waste",
+                "not useful"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "course_inquiry",
+                "keywords": [
+                    "course",
+                    "program",
+                    "curriculum",
+                    "syllabus",
+                    "what will i learn",
+                    "content",
+                    "padhai",
+                    "seekhna"
+                ]
+            },
+            {
+                "intent": "enrollment_interest",
+                "keywords": [
+                    "enroll",
+                    "register",
+                    "admission",
+                    "join",
+                    "apply",
+                    "sign up",
+                    "daakhila"
+                ]
+            },
+            {
+                "intent": "fee_inquiry",
+                "keywords": [
+                    "fee",
+                    "fees",
+                    "cost",
+                    "price",
+                    "installment",
+                    "emi",
+                    "scholarship",
+                    "kitna",
+                    "paisa"
+                ]
+            },
+            {
+                "intent": "schedule_inquiry",
+                "keywords": [
+                    "batch",
+                    "timing",
+                    "schedule",
+                    "duration",
+                    "start date",
+                    "weekend",
+                    "kab",
+                    "samay"
+                ]
+            },
+            {
+                "intent": "placement_query",
+                "keywords": [
+                    "placement",
+                    "job",
+                    "career",
+                    "salary",
+                    "company",
+                    "internship",
+                    "naukri",
+                    "package"
+                ]
+            },
+            {
+                "intent": "certificate_query",
+                "keywords": [
+                    "certificate",
+                    "degree",
+                    "diploma",
+                    "recognized",
+                    "valid",
+                    "accredited"
+                ]
+            },
+            {
+                "intent": "eligibility_check",
+                "keywords": [
+                    "eligible",
+                    "qualification",
+                    "requirement",
+                    "criteria",
+                    "age",
+                    "background",
+                    "prerequisite"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "enrolled",
+                "label": "Enrolled / Seat Booked",
+                "keywords": [
+                    "enroll",
+                    "registered",
+                    "signed up",
+                    "seat booked",
+                    "admitted",
+                    "joined"
+                ]
+            },
+            {
+                "outcome": "demo_booked",
+                "label": "Demo/Trial Class Booked",
+                "keywords": [
+                    "demo",
+                    "trial class",
+                    "free session",
+                    "attend",
+                    "come and see"
+                ]
+            },
+            {
+                "outcome": "interested",
+                "label": "Interested / Warm Lead",
+                "keywords": [
+                    "interested",
+                    "tell me more",
+                    "send details",
+                    "sounds good",
+                    "will think"
+                ]
+            },
+            {
+                "outcome": "callback_requested",
+                "label": "Callback Requested",
+                "keywords": [
+                    "call back",
+                    "later",
+                    "busy",
+                    "discuss with family",
+                    "need time"
+                ]
+            },
+            {
+                "outcome": "not_interested",
+                "label": "Not Interested",
+                "keywords": [
+                    "not interested",
+                    "no thanks",
+                    "already enrolled elsewhere",
+                    "don't need"
+                ]
+            },
+            {
+                "outcome": "fee_concern",
+                "label": "Fee Concern Raised",
+                "keywords": [
+                    "expensive",
+                    "can't afford",
+                    "discount",
+                    "scholarship",
+                    "installment needed"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Courses & Programs": [
+                "course",
+                "program",
+                "curriculum",
+                "syllabus",
+                "subject",
+                "stream"
+            ],
+            "Fees & Scholarships": [
+                "fee",
+                "cost",
+                "scholarship",
+                "discount",
+                "emi",
+                "installment",
+                "financial aid"
+            ],
+            "Batch & Schedule": [
+                "batch",
+                "timing",
+                "schedule",
+                "duration",
+                "start",
+                "weekend",
+                "weekday"
+            ],
+            "Placements & Career": [
+                "placement",
+                "job",
+                "career",
+                "salary",
+                "company",
+                "industry",
+                "internship"
+            ],
+            "Eligibility": [
+                "eligible",
+                "qualification",
+                "prerequisite",
+                "requirement",
+                "age",
+                "background"
+            ],
+            "Certification": [
+                "certificate",
+                "degree",
+                "diploma",
+                "accredited",
+                "recognized",
+                "valid"
+            ]
+        }
+    },
+    {
+        "id": "real_estate",
+        "name": "Real Estate & Property",
+        "description": "Optimized for real estate calls — property inquiries, site visits, pricing negotiations, documentation.",
+        "keywords": {
+            "positive": [
+                "interested",
+                "like it",
+                "perfect location",
+                "good price",
+                "will visit",
+                "book",
+                "advance",
+                "love it",
+                "beautiful",
+                "yes",
+                "great"
+            ],
+            "negative": [
+                "too expensive",
+                "far",
+                "not interested",
+                "small",
+                "old",
+                "noisy",
+                "bad location",
+                "no parking",
+                "not worth",
+                "overpriced"
+            ]
+        },
+        "intentPatterns": [
+            {
+                "intent": "property_inquiry",
+                "keywords": [
+                    "property",
+                    "flat",
+                    "apartment",
+                    "house",
+                    "plot",
+                    "villa",
+                    "ghar",
+                    "makan",
+                    "bhk"
+                ]
+            },
+            {
+                "intent": "site_visit",
+                "keywords": [
+                    "visit",
+                    "see",
+                    "tour",
+                    "come",
+                    "look at",
+                    "show me",
+                    "dekhna",
+                    "aana"
+                ]
+            },
+            {
+                "intent": "pricing",
+                "keywords": [
+                    "price",
+                    "cost",
+                    "rate",
+                    "per sqft",
+                    "budget",
+                    "negotiable",
+                    "offer",
+                    "kitna",
+                    "daam"
+                ]
+            },
+            {
+                "intent": "location_query",
+                "keywords": [
+                    "location",
+                    "area",
+                    "locality",
+                    "nearby",
+                    "connectivity",
+                    "metro",
+                    "school",
+                    "hospital",
+                    "jagah"
+                ]
+            },
+            {
+                "intent": "amenities",
+                "keywords": [
+                    "amenities",
+                    "parking",
+                    "gym",
+                    "pool",
+                    "garden",
+                    "security",
+                    "lift",
+                    "power backup"
+                ]
+            },
+            {
+                "intent": "documentation",
+                "keywords": [
+                    "document",
+                    "registration",
+                    "agreement",
+                    "loan",
+                    "home loan",
+                    "approval",
+                    "rera",
+                    "kagaz"
+                ]
+            },
+            {
+                "intent": "possession",
+                "keywords": [
+                    "possession",
+                    "ready to move",
+                    "under construction",
+                    "completion",
+                    "handover",
+                    "kab milega"
+                ]
+            }
+        ],
+        "outcomePatterns": [
+            {
+                "outcome": "visit_scheduled",
+                "label": "Site Visit Scheduled",
+                "keywords": [
+                    "visit",
+                    "come",
+                    "see",
+                    "tomorrow",
+                    "this weekend",
+                    "schedule",
+                    "book visit"
+                ]
+            },
+            {
+                "outcome": "booking_done",
+                "label": "Booking / Token Paid",
+                "keywords": [
+                    "book",
+                    "token",
+                    "advance",
+                    "reserve",
+                    "block unit",
+                    "payment done"
+                ]
+            },
+            {
+                "outcome": "interested",
+                "label": "Interested / Considering",
+                "keywords": [
+                    "interested",
+                    "like it",
+                    "sounds good",
+                    "send details",
+                    "will discuss",
+                    "think about"
+                ]
+            },
+            {
+                "outcome": "price_negotiation",
+                "label": "Price Negotiation",
+                "keywords": [
+                    "negotiate",
+                    "lower price",
+                    "best price",
+                    "discount",
+                    "reduce",
+                    "final offer"
+                ]
+            },
+            {
+                "outcome": "not_interested",
+                "label": "Not Interested",
+                "keywords": [
+                    "not interested",
+                    "too far",
+                    "too expensive",
+                    "don't like",
+                    "not what we want"
+                ]
+            },
+            {
+                "outcome": "callback_requested",
+                "label": "Callback Requested",
+                "keywords": [
+                    "call later",
+                    "busy",
+                    "discuss with family",
+                    "spouse",
+                    "need time"
+                ]
+            },
+            {
+                "outcome": "unknown",
+                "label": "Undetermined",
+                "keywords": []
+            }
+        ],
+        "topicMap": {
+            "Property Details": [
+                "bhk",
+                "sqft",
+                "floor",
+                "facing",
+                "carpet area",
+                "configuration",
+                "layout"
+            ],
+            "Location & Connectivity": [
+                "location",
+                "area",
+                "metro",
+                "highway",
+                "school",
+                "hospital",
+                "market"
+            ],
+            "Pricing & Payment": [
+                "price",
+                "rate",
+                "emi",
+                "home loan",
+                "down payment",
+                "installment"
+            ],
+            "Amenities & Features": [
+                "parking",
+                "gym",
+                "pool",
+                "garden",
+                "security",
+                "lift",
+                "power backup"
+            ],
+            "Legal & Documentation": [
+                "rera",
+                "registration",
+                "agreement",
+                "stamp duty",
+                "approval",
+                "noc"
+            ],
+            "Possession & Timeline": [
+                "possession",
+                "ready to move",
+                "construction",
+                "handover",
+                "completion"
+            ]
+        }
+    }
+]

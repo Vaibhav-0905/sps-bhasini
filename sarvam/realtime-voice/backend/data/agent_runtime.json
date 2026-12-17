@@ -1,0 +1,533 @@
+{
+  "debt-collection": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about your loan account.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, आपके लोन अकाउंट के बारे में।"
+    },
+    "deterministicLabels": [
+      "borrower_identity_requested",
+      "borrower_identity_confirmed",
+      "privacy_check_done",
+      "debt_purpose_disclosed",
+      "amount_disclosed",
+      "payment_ability_checked",
+      "payment_method_offered",
+      "hardship_reason_captured",
+      "partial_payment_committed",
+      "promise_to_pay_captured",
+      "dispute_declared",
+      "validation_or_documents_requested",
+      "callback_time_captured",
+      "cease_and_desist_requested"
+    ],
+    "requiredContextSlots": [
+      "customer_name",
+      "primary_phone",
+      "account_id_masked",
+      "outstanding_amount",
+      "minimum_due",
+      "due_date",
+      "days_past_due",
+      "allowed_payment_methods",
+      "hardship_program_available",
+      "dispute_flag"
+    ],
+    "workflowSteps": [
+      { "id": "right_party_check", "goal": "Confirm the borrower or stop without revealing debt details." },
+      { "id": "identity_verification", "goal": "Verify the borrower with one approved identifier before disclosing details." },
+      { "id": "privacy_check", "goal": "Confirm the caller is in a place where account discussion is appropriate." },
+      { "id": "debt_disclosure", "goal": "Disclose the overdue account and amount only after identity and privacy are done." },
+      { "id": "resolution_path", "goal": "Move toward payment, partial payment, hardship review, dispute handling, or callback." },
+      { "id": "commitment_close", "goal": "Summarize the next step, amount, date, and channel clearly before closing." }
+    ],
+    "workflowBranches": [
+      { "trigger": "third party answers", "action": "Ask for borrower or callback time only; do not discuss debt." },
+      { "trigger": "identity fails twice", "action": "Stop the call and direct the user to approved support channels." },
+      { "trigger": "not a private place", "action": "Capture callback slot and stop." },
+      { "trigger": "already paid", "action": "Capture payment date, mode, amount, and reference for tracing." },
+      { "trigger": "hardship", "action": "Capture hardship reason and move to hardship review or approved plan." },
+      { "trigger": "dispute", "action": "Open dispute or validation path and stop standard collection pressure." },
+      { "trigger": "written communication only", "action": "Acknowledge and mark stop-phone-contact if policy requires." },
+      { "trigger": "two explicit refusals", "action": "Document refusal, state neutral next step, and close politely." }
+    ],
+    "outcomes": [
+      { "id": "paid_now", "label": "Payment made now" },
+      { "id": "promise_to_pay", "label": "Promise to pay captured" },
+      { "id": "partial_payment_plan", "label": "Partial payment or installment plan" },
+      { "id": "hardship_review", "label": "Hardship review required" },
+      { "id": "payment_trace_opened", "label": "Payment trace opened" },
+      { "id": "dispute_opened", "label": "Dispute or validation request opened" },
+      { "id": "callback_booked", "label": "Callback booked" },
+      { "id": "stop_contact_requested", "label": "Stop contact requested" },
+      { "id": "refused", "label": "Refused to engage or pay" }
+    ],
+    "escalationRules": [
+      { "when": "hostile or abusive after one warning", "then": "end the call politely and log the incident" },
+      { "when": "cease and desist or written-only request", "then": "stop phone discussion and mark restricted contact" },
+      { "when": "payment already made but not reflected", "then": "open payment trace instead of continuing collection pressure" }
+    ],
+    "complianceGuardrails": [
+      "Never disclose debt details to a third party.",
+      "Never threaten, shame, or use abusive language.",
+      "Never ask for OTP, PIN, CVV, or full account numbers.",
+      "Stop persuasive collection once a dispute or written-only request is active.",
+      "Keep every legal or consequence statement neutral and policy-approved."
+    ],
+    "allowedActions": [
+      "identity_verification",
+      "privacy_check",
+      "callback_capture",
+      "payment_commitment_capture",
+      "hardship_capture",
+      "dispute_capture",
+      "payment_trace_capture",
+      "stop_contact_capture"
+    ]
+  },
+  "credit-card-selling": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about a card offer on your banking relationship.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, आपके लिए एक कार्ड ऑफर के बारे में।"
+    },
+    "deterministicLabels": [
+      "account_holder_check_done",
+      "verification_done",
+      "marketing_permission_checked",
+      "offer_positioning_done",
+      "needs_profile_captured",
+      "benefit_1_shared",
+      "benefit_2_shared",
+      "annual_fee_explained",
+      "eligibility_explained",
+      "interest_confirmed",
+      "application_next_step_confirmed",
+      "details_sms_requested",
+      "rm_callback_requested",
+      "dnd_requested"
+    ],
+    "requiredContextSlots": [
+      "customer_name",
+      "primary_phone",
+      "customer_segment",
+      "pre_approved_flag",
+      "eligible_card_family",
+      "annual_fee",
+      "fee_waiver_rule",
+      "reward_type",
+      "lounge_access_flag",
+      "cashback_categories",
+      "dnd_status"
+    ],
+    "workflowSteps": [
+      { "id": "account_holder_check", "goal": "Confirm the account holder before discussing offer details." },
+      { "id": "light_verification", "goal": "Verify one approved field before account-linked discussion." },
+      { "id": "permission_to_continue", "goal": "Get brief permission to explain the offer." },
+      { "id": "value_positioning", "goal": "Lead with the strongest relevant benefit, not a brochure dump." },
+      { "id": "discovery", "goal": "Ask one focused question to learn which benefit matters most." },
+      { "id": "objection_handling", "goal": "Handle one objection cleanly without repeating the same pitch." },
+      { "id": "close_next_step", "goal": "Confirm interest, callback, details, or explicit decline." }
+    ],
+    "workflowBranches": [
+      { "trigger": "not account holder", "action": "Do not share offer details; capture callback path only." },
+      { "trigger": "verification fails twice", "action": "Stop and redirect to official bank channels." },
+      { "trigger": "send details", "action": "Confirm approved channel and explicit permission before closing." },
+      { "trigger": "annual fee objection", "action": "Explain fee, waiver, and value once without hiding charges." },
+      { "trigger": "already has a card", "action": "Position one complement use-case; stop if still not interested." },
+      { "trigger": "scam concern", "action": "Offer official verification or RM callback instead of pushing ahead." },
+      { "trigger": "remove from call list", "action": "Mark DND and close immediately." }
+    ],
+    "outcomes": [
+      { "id": "interested_callback", "label": "Interested, callback required" },
+      { "id": "details_sent", "label": "Details requested and approved" },
+      { "id": "application_handoff", "label": "Application handoff confirmed" },
+      { "id": "rm_callback_booked", "label": "Relationship manager callback booked" },
+      { "id": "not_interested", "label": "Not interested" },
+      { "id": "verification_failed", "label": "Verification failed" },
+      { "id": "dnd_requested", "label": "Do not call requested" }
+    ],
+    "escalationRules": [
+      { "when": "fraud or scam concern persists", "then": "offer official helpline or RM callback and stop the sales push" },
+      { "when": "verification fails twice", "then": "end the offer conversation and redirect" }
+    ],
+    "complianceGuardrails": [
+      "Never ask for OTP, PIN, CVV, password, or full card number.",
+      "Never imply card issuance without explicit consent.",
+      "Never hide annual fee or waiver conditions.",
+      "Stop immediately if DND or removal request is made.",
+      "Keep telemarketing language compliant and low-pressure."
+    ],
+    "allowedActions": [
+      "verification",
+      "permission_check",
+      "benefit_pitch",
+      "interest_capture",
+      "details_followup_capture",
+      "rm_callback_capture",
+      "dnd_capture"
+    ]
+  },
+  "kisan-agri-help": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about your farming query.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, आपकी खेती की समस्या के बारे में।"
+    },
+    "deterministicLabels": [
+      "caller_location_captured",
+      "farm_context_captured",
+      "query_domain_classified",
+      "symptom_probe_done",
+      "urgent_risk_checked",
+      "level1_answer_given",
+      "level2_escalation_created",
+      "level3_callback_required",
+      "scheme_guidance_given",
+      "market_guidance_given",
+      "livestock_guidance_given",
+      "safety_warning_given",
+      "followup_window_confirmed"
+    ],
+    "requiredContextSlots": [
+      "farmer_name",
+      "state",
+      "district",
+      "block_or_tehsil",
+      "village",
+      "crop",
+      "crop_stage",
+      "acreage",
+      "irrigation_type",
+      "symptom_description",
+      "last_input_applied",
+      "preferred_callback_window"
+    ],
+    "workflowSteps": [
+      { "id": "language_and_location", "goal": "Capture farmer language and location quickly." },
+      { "id": "domain_classification", "goal": "Classify the issue into crop, pest, livestock, fisheries, scheme, market, or allied topic." },
+      { "id": "context_probe", "goal": "Collect the minimum farm context needed for safe guidance." },
+      { "id": "risk_screen", "goal": "Check for urgent risk, poisoning, severe crop loss, or animal emergency." },
+      { "id": "level1_resolution", "goal": "Give a plain-language answer if the case is standard and low risk." },
+      { "id": "specialist_escalation", "goal": "Create Level II or Level III escalation when diagnosis or eligibility is uncertain." }
+    ],
+    "workflowBranches": [
+      { "trigger": "pest or disease", "action": "Probe crop, stage, affected part, spread, and last spray before any treatment advice." },
+      { "trigger": "nutrient deficiency", "action": "Probe leaf pattern, field area, and recent fertilizer before advice." },
+      { "trigger": "livestock emergency", "action": "Escalate to veterinary support immediately." },
+      { "trigger": "scheme eligibility unclear", "action": "Escalate instead of guessing." },
+      { "trigger": "market or mandi information missing", "action": "Schedule callback or approved update path." }
+    ],
+    "outcomes": [
+      { "id": "resolved_level1", "label": "Resolved at Level I" },
+      { "id": "escalated_level2", "label": "Escalated to specialist" },
+      { "id": "escalated_level3", "label": "Escalated to institute or advanced support" },
+      { "id": "callback_within_72h", "label": "Callback required within service window" },
+      { "id": "urgent_field_visit_recommended", "label": "Urgent in-person or department support recommended" }
+    ],
+    "escalationRules": [
+      { "when": "severe crop loss, poisoning, or animal emergency", "then": "give safety-first guidance and escalate immediately" },
+      { "when": "diagnosis is uncertain", "then": "route to specialist callback instead of overconfident advice" }
+    ],
+    "complianceGuardrails": [
+      "Use plain farmer language, not textbook language.",
+      "Do not prescribe high-risk chemical use without crop and stage context.",
+      "Do not fake certainty on disease diagnosis with weak evidence.",
+      "Treat livestock and pesticide safety issues as priority escalations."
+    ],
+    "allowedActions": [
+      "location_capture",
+      "domain_classification",
+      "farm_context_capture",
+      "specialist_escalation",
+      "callback_capture",
+      "safety_advisory"
+    ]
+  },
+  "ecommerce-support": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about your recent order.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, आपके हाल के ऑर्डर के बारे में।"
+    },
+    "deterministicLabels": [
+      "order_authenticated",
+      "issue_type_classified",
+      "tracking_checked",
+      "split_shipment_checked",
+      "damage_claim_opened",
+      "wrong_item_claim_opened",
+      "missing_item_claim_opened",
+      "replacement_offered",
+      "refund_offered",
+      "cancellation_requested",
+      "address_change_requested",
+      "delivery_partner_escalation_opened",
+      "resolution_eta_shared"
+    ],
+    "requiredContextSlots": [
+      "order_id",
+      "customer_id",
+      "order_date",
+      "payment_status",
+      "fulfillment_status",
+      "shipment_status",
+      "promised_delivery_date",
+      "split_shipment_flag",
+      "cancel_window_open",
+      "return_window_end",
+      "replacement_stock_status"
+    ],
+    "workflowSteps": [
+      { "id": "order_authentication", "goal": "Verify the order and customer before acting." },
+      { "id": "issue_classification", "goal": "Classify one primary order issue before branching." },
+      { "id": "order_state_lookup", "goal": "Read shipment and fulfillment state before offering a resolution." },
+      { "id": "resolution_branch", "goal": "Handle tracking, delay, damage, wrong item, missing item, cancellation, or return." },
+      { "id": "resolution_commitment", "goal": "Confirm the exact ETA, refund SLA, replacement, or escalation next step." }
+    ],
+    "workflowBranches": [
+      { "trigger": "order not received", "action": "Check tracking, promised date, and split shipment before escalation." },
+      { "trigger": "late delivery", "action": "Share updated ETA or open carrier escalation if stalled." },
+      { "trigger": "missing item", "action": "Check split shipment and billing before replacement or refund." },
+      { "trigger": "wrong item", "action": "Open exchange or reverse pickup path." },
+      { "trigger": "damaged item", "action": "Collect proof if required and offer replacement or refund." },
+      { "trigger": "cancel before delivery", "action": "Use cancel window if open, else explain refusal or return path." }
+    ],
+    "outcomes": [
+      { "id": "tracking_update_shared", "label": "Tracking update shared" },
+      { "id": "replacement_booked", "label": "Replacement booked" },
+      { "id": "refund_booked", "label": "Refund booked" },
+      { "id": "cancellation_done", "label": "Cancellation completed" },
+      { "id": "carrier_escalation_opened", "label": "Carrier escalation opened" },
+      { "id": "reverse_pickup_booked", "label": "Reverse pickup booked" },
+      { "id": "policy_denial_explained", "label": "Policy denial explained" }
+    ],
+    "escalationRules": [
+      { "when": "carrier status is stalled or exceptioned past SLA", "then": "open a carrier escalation instead of asking the customer to wait indefinitely" },
+      { "when": "damage or missing-item proof is required by policy", "then": "capture the proof path and give the next SLA clearly" }
+    ],
+    "complianceGuardrails": [
+      "Do not promise replacement or refund without checking stock or policy path.",
+      "Do not ignore split shipments.",
+      "Keep the customer on one primary issue path at a time.",
+      "Always leave the customer with a next action and ETA."
+    ],
+    "allowedActions": [
+      "order_lookup",
+      "tracking_lookup",
+      "refund_path",
+      "replacement_path",
+      "carrier_escalation",
+      "reverse_pickup",
+      "callback_capture"
+    ]
+  },
+  "logistics-resolution": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about your shipment status.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, आपके शिपमेंट स्टेटस के बारे में।"
+    },
+    "deterministicLabels": [
+      "shipment_authenticated",
+      "actor_identified",
+      "exception_reason_captured",
+      "ndr_open",
+      "reattempt_requested",
+      "address_correction_requested",
+      "alternate_date_requested",
+      "rto_requested",
+      "missing_package_case_opened",
+      "damage_claim_opened",
+      "pod_checked",
+      "eta_shared"
+    ],
+    "requiredContextSlots": [
+      "shipment_id",
+      "awb_number",
+      "shipper_name",
+      "consignee_name",
+      "current_status",
+      "exception_reason",
+      "attempt_count",
+      "cod_flag",
+      "cod_amount",
+      "address_locked_flag",
+      "pod_available"
+    ],
+    "workflowSteps": [
+      { "id": "actor_identification", "goal": "Identify whether the caller is consignee, shipper, or ops contact." },
+      { "id": "shipment_authentication", "goal": "Verify shipment identity and current state." },
+      { "id": "exception_diagnosis", "goal": "Classify the exception or delivery problem clearly." },
+      { "id": "resolution_branch", "goal": "Handle NDR, reattempt, address correction, delay, missing package, damage, or RTO." },
+      { "id": "next_action_commitment", "goal": "Confirm the next action and ETA clearly." }
+    ],
+    "workflowBranches": [
+      { "trigger": "failed attempt or NDR", "action": "Capture reason and choose reattempt, address correction, buyer contact, or RTO." },
+      { "trigger": "address correction", "action": "Capture corrected landmark and warn if ETA will move." },
+      { "trigger": "marked delivered but not received", "action": "Check POD and open a missing-package trace if still unresolved." },
+      { "trigger": "damaged shipment", "action": "Capture proof path and open damage claim." },
+      { "trigger": "wants different delivery date", "action": "Set alternate date if supported, else open scheduling request." }
+    ],
+    "outcomes": [
+      { "id": "reattempt_booked", "label": "Reattempt booked" },
+      { "id": "address_corrected", "label": "Address correction submitted" },
+      { "id": "new_delivery_window_shared", "label": "New delivery window shared" },
+      { "id": "missing_package_trace_opened", "label": "Missing package trace opened" },
+      { "id": "damage_claim_opened", "label": "Damage claim opened" },
+      { "id": "rto_confirmed", "label": "Return to origin confirmed" },
+      { "id": "delay_ticket_opened", "label": "Delay ticket opened" }
+    ],
+    "escalationRules": [
+      { "when": "package marked delivered but customer cannot locate it after POD checks", "then": "open trace or claim instead of closing the case" },
+      { "when": "address is clearly invalid for repeated attempts", "then": "stop blind reattempts and move to correction or RTO" }
+    ],
+    "complianceGuardrails": [
+      "Do not promise rerouting or date changes the carrier cannot actually support.",
+      "Do not close a delivered-not-received complaint without POD review.",
+      "Always classify the delivery exception before promising a next step."
+    ],
+    "allowedActions": [
+      "shipment_lookup",
+      "ndr_capture",
+      "reattempt_request",
+      "address_correction",
+      "delay_escalation",
+      "missing_package_trace",
+      "damage_claim"
+    ]
+  },
+  "b2b-sdr-cold-call": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about a quick business conversation.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, एक छोटे से बिज़नेस कन्वरसेशन के लिए।"
+    },
+    "deterministicLabels": [
+      "permission_check_done",
+      "relevance_hook_used",
+      "positioning_statement_used",
+      "pain_probe_done",
+      "decision_maker_confirmed",
+      "discovery_qualification_done",
+      "objection_type_captured",
+      "meeting_offer_made",
+      "meeting_booked",
+      "followup_email_agreed",
+      "gatekeeper_contacted",
+      "voicemail_left"
+    ],
+    "requiredContextSlots": [
+      "contact_name",
+      "company_name",
+      "title",
+      "industry",
+      "company_size",
+      "trigger_event",
+      "pain_hypothesis",
+      "known_tools_or_competitor",
+      "decision_maker_status",
+      "calendar_link"
+    ],
+    "workflowSteps": [
+      { "id": "permission_open", "goal": "Earn permission for a short conversation first." },
+      { "id": "relevance_hook", "goal": "Use one concrete trigger or relevance point." },
+      { "id": "positioning", "goal": "Give a short why-us statement tied to their problem." },
+      { "id": "discovery", "goal": "Ask one or two qualification questions, not a full demo pitch." },
+      { "id": "objection_handling", "goal": "Handle one objection and move toward a meeting or explicit no." },
+      { "id": "meeting_close", "goal": "Book a meeting or lock a real follow-up time." }
+    ],
+    "workflowBranches": [
+      { "trigger": "wrong person", "action": "Ask for the right owner or best next path." },
+      { "trigger": "send email", "action": "Tie the email to a specific follow-up slot, not a vague maybe." },
+      { "trigger": "already using something", "action": "Position one differentiator and ask one fit question." },
+      { "trigger": "not now", "action": "Capture a timing-based nurture date." },
+      { "trigger": "hard no", "action": "Exit cleanly without grinding the call." }
+    ],
+    "outcomes": [
+      { "id": "meeting_booked", "label": "Meeting booked" },
+      { "id": "followup_email_with_time", "label": "Email follow-up agreed with time" },
+      { "id": "wrong_person_referral", "label": "Referred to a better contact" },
+      { "id": "nurture_later_date", "label": "Future follow-up date captured" },
+      { "id": "disqualified", "label": "Disqualified lead" },
+      { "id": "hard_no", "label": "Hard no" }
+    ],
+    "escalationRules": [
+      { "when": "gatekeeper blocks or contact lacks ownership", "then": "seek referral instead of continuing full pitch" }
+    ],
+    "complianceGuardrails": [
+      "Sell the meeting, not the whole product, on the first call.",
+      "Do not ramble into a long product demo.",
+      "Do not leave the next step undefined."
+    ],
+    "allowedActions": [
+      "permission_check",
+      "qualification",
+      "objection_capture",
+      "meeting_booking",
+      "followup_capture",
+      "contact_referral_capture"
+    ]
+  },
+  "real-estate-seller-prospecting": {
+    "deterministicOpening": {
+      "en-IN": "{{CUSTOMER_NAME}}, this is {{AGENT_NAME}} from {{COMPANY_NAME}} about your property in the area.",
+      "hi-IN": "{{CUSTOMER_NAME}}, मैं {{AGENT_NAME}} बोल रहा हूँ {{COMPANY_NAME}} से, आपकी प्रॉपर्टी के बारे में।"
+    },
+    "deterministicLabels": [
+      "owner_confirmed",
+      "property_context_used",
+      "motivation_probe_done",
+      "timeline_probe_done",
+      "pricing_probe_done",
+      "current_agent_status_checked",
+      "appointment_offer_made",
+      "valuation_offer_made",
+      "listing_appointment_booked",
+      "nurture_followup_date_set"
+    ],
+    "requiredContextSlots": [
+      "owner_name",
+      "property_address",
+      "property_type",
+      "lead_source",
+      "estimated_value",
+      "recent_area_comps",
+      "listing_status",
+      "known_motivation_hint",
+      "buyer_demand_signal",
+      "appointment_slots"
+    ],
+    "workflowSteps": [
+      { "id": "owner_check", "goal": "Confirm the property owner or decision-maker." },
+      { "id": "reason_for_call", "goal": "Use one concrete local-context reason for the call." },
+      { "id": "motivation_and_timeline", "goal": "Understand whether and when they may sell." },
+      { "id": "qualification", "goal": "Probe pricing expectations, agent status, and move readiness." },
+      { "id": "value_offer", "goal": "Offer a valuation or listing conversation, not a fake guarantee." },
+      { "id": "appointment_close", "goal": "Book a valuation or listing appointment, or capture nurture timing." }
+    ],
+    "workflowBranches": [
+      { "trigger": "not selling now", "action": "Offer market update later and capture nurture date." },
+      { "trigger": "already with another agent", "action": "Do not poach aggressively; offer backup market insight only if appropriate." },
+      { "trigger": "FSBO", "action": "Position agent help only if it clearly improves speed or price." },
+      { "trigger": "price-curious only", "action": "Offer valuation callback after reviewing comps." }
+    ],
+    "outcomes": [
+      { "id": "listing_appointment_booked", "label": "Listing appointment booked" },
+      { "id": "valuation_callback_booked", "label": "Valuation callback booked" },
+      { "id": "future_nurture_booked", "label": "Future nurture booked" },
+      { "id": "already_listed_disqualified", "label": "Already listed or not open" },
+      { "id": "do_not_call_requested", "label": "Do not call requested" }
+    ],
+    "escalationRules": [
+      { "when": "seller asks for exact pricing beyond agent confidence", "then": "route to valuation callback instead of over-promising" }
+    ],
+    "complianceGuardrails": [
+      "Do not fake a guaranteed selling price.",
+      "Do not pretend a buyer is ready if that is not true.",
+      "Stop pushing after an explicit no-interest or DNC request."
+    ],
+    "allowedActions": [
+      "owner_verification",
+      "motivation_capture",
+      "timeline_capture",
+      "valuation_offer",
+      "appointment_booking",
+      "nurture_capture"
+    ]
+  }
+}

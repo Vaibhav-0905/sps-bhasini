@@ -1,0 +1,14 @@
+annotated-types==0.7.0
+fastapi==0.135.2
+plivo==4.45.0
+pipecat-ai[google,livekit,silero,websocket]==0.0.107
+pydantic==2.12.5
+pydantic-core==2.41.5
+pyrnnoise==0.4.3
+python-dotenv==1.2.2
+sarvamai==0.1.27
+typing-inspection==0.4.2
+twilio==9.10.4
+uvicorn[standard]==0.42.0
+livekit-api>=0.7.0
+livekit-agents>=0.8.0
